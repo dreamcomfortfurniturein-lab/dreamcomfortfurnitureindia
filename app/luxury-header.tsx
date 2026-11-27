@@ -17,7 +17,7 @@ export default function LuxuryHeader() {
     { name: "Special Rooms", href: "#special-rooms" },
     { name: "Living Room", href: "/products?category=Living Room" },
     { name: "Bedroom", href: "/products?category=Bedroom Sets" },
-    { name: "Custom Orders", href: "/business-plan" },
+    { name: "Custom Orders", href: "/stores" },
     { name: "Projects", href: "#craftsmanship" },
     { name: "Contact Us", href: "/stores" },
   ];

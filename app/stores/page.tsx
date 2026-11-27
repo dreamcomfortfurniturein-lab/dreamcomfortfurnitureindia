@@ -1,141 +1,168 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Showrooms & Experience Centers | Dream Comfort Furniture India",
-  description: "Visit our furniture experience centers and luxury showrooms across India.",
+  title: "Showrooms & Experience Centers | Dream Comfort Furniture India – Visakhapatnam",
+  description:
+    "Visit Dream Comfort Furniture India's showrooms in Visakhapatnam. Railway New Colony & Madhurawada showrooms. Tied up with Sky Limits Furniture (Est. 2013). MSME Registered: UDYAM-AP-10-0152030.",
 };
 
 export default function StoresPage() {
-  const openStore = {
-    city: "Visakhapatnam (Flagship Experience Center)",
-    address: "Railway New Colony, Opposite HDFC Bank, Above ORA Motors Showroom, Visakhapatnam, Andhra Pradesh",
-    phone1: "9959427831",
-    phone2: "9347965863",
-    timings: "10:00 AM – 9:00 PM (All 7 Days Open)",
-    type: "Now Open • Flagship Showroom",
-  };
-
-  const upcomingCities = [
-    { city: "Hyderabad", state: "Telangana" },
-    { city: "Bengaluru", state: "Karnataka" },
-    { city: "Delhi NCR", state: "Gurugram / Delhi" },
+  const showrooms = [
+    {
+      id: 1,
+      name: "Railway New Colony Showroom",
+      address:
+        "Opposite HDFC Bank, Above ORA Motors Showroom, Railway New Colony, Visakhapatnam, Andhra Pradesh",
+      phone1: "9959427831",
+      phone2: "9347965863",
+      timings: "10:00 AM – 9:00 PM (All 7 Days Open)",
+      waMsg:
+        "Hi, I want to visit the Dream Comfort Furniture showroom at Railway New Colony, Visakhapatnam.",
+      badge: "Flagship Showroom",
+    },
+    {
+      id: 2,
+      name: "Madhurawada Showroom",
+      address: "Madhurawada, Visakhapatnam, Andhra Pradesh",
+      phone1: "9959427831",
+      phone2: "9347965863",
+      timings: "10:00 AM – 9:00 PM (All 7 Days Open)",
+      waMsg:
+        "Hi, I want to visit the Dream Comfort Furniture showroom at Madhurawada, Visakhapatnam.",
+      badge: "Now Open",
+    },
   ];
 
   return (
     <main className="bg-navy-900 text-sand-100 min-h-screen py-16 px-4 sm:px-8 lg:px-12">
       <div className="max-w-6xl mx-auto space-y-12">
+
+        {/* Header */}
         <div className="text-center space-y-3">
-          <span className="text-xs font-bold text-gold uppercase tracking-wider">Experience Centers & Showrooms</span>
+          <span className="text-xs font-bold text-gold uppercase tracking-wider">
+            Experience Centers &amp; Showrooms
+          </span>
           <h1 className="font-display text-4xl sm:text-5xl font-extrabold text-sand-100">
-            Visit DreamComfortFurnitureIndia
+            Visit Us in Visakhapatnam
           </h1>
           <p className="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto">
-            Experience our genuine seasoned Sheesham and solid CP Teakwood collections in person. Inspect joinery quality, try our ergonomic mattresses and chairs, and consult with our design architects.
+            Touch and feel genuine seasoned Sheesham and solid CP Teak collections in person. Inspect joinery quality,
+            try our ergonomic recliners, and consult our master craftsmen for custom bespoke orders.
           </p>
         </div>
 
-        {/* Flagship Showroom Highlight */}
-        <div className="glass-card p-8 rounded-3xl border-2 border-gold/60 shadow-2xl bg-gradient-to-b from-navy-900/90 to-navy-950/95 space-y-6">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 inline-flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              {openStore.type}
-            </span>
-            <span className="text-xs text-gold font-semibold">
-              ✨ Master State Display & Studio
-            </span>
-          </div>
-
+        {/* Sky Limits Heritage Banner */}
+        <div className="glass-card p-6 rounded-2xl border border-gold/30 bg-gradient-to-br from-navy-950 to-navy-900 flex flex-col sm:flex-row items-center gap-5">
+          <span className="text-5xl shrink-0">🏡</span>
           <div>
-            <h2 className="font-display font-bold text-2xl sm:text-3xl text-sand-100">
-              {openStore.city}
-            </h2>
-            <p className="text-sm text-slate-200 mt-2 flex items-start gap-2">
-              <span className="text-gold text-base">📍</span>
-              <span>{openStore.address}</span>
+            <p className="font-display text-xl font-bold text-sand-100">
+              Sky Limits Furniture — Est. 2013
+            </p>
+            <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+              Dream Comfort Furniture India is proudly tied up with <strong className="text-gold">Sky Limits Furniture</strong>,
+              our family&apos;s legacy brand that has been serving Visakhapatnam since 2013. Walk into our showrooms and
+              experience over a decade of trusted craftsmanship in person.
             </p>
           </div>
+        </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-slate-700/60 text-xs">
-            <div className="p-3.5 rounded-xl bg-navy-950 border border-slate-700 space-y-1">
-              <span className="text-slate-400 block font-medium">📞 Direct Helpline:</span>
-              <div className="flex items-center gap-2 text-gold font-bold text-sm">
-                <a href={`tel:${openStore.phone1}`} className="hover:underline">
-                  +91 {openStore.phone1}
+        {/* 🎄 Christmas Festive Banner */}
+        <div
+          className="rounded-2xl p-5 text-center border"
+          style={{
+            background: "linear-gradient(90deg,#0d2a0d,#8b0000 50%,#0d2a0d)",
+            borderColor: "rgba(212,175,55,0.4)",
+            color: "#fdf6e3",
+          }}
+        >
+          <span className="text-2xl">🎄</span>{" "}
+          <strong style={{ color: "#D4AF37" }}>Christmas Offers Coming Soon!</strong>{" "}
+          Exclusive festive deals on luxury sofas &amp; handcrafted furniture at our Visakhapatnam showrooms. Walk in &amp; experience the magic!
+          {" "}<span className="text-2xl">❄️</span>
+        </div>
+
+        {/* Two Showroom Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {showrooms.map((s) => (
+            <div
+              key={s.id}
+              className="glass-card p-7 rounded-3xl border-2 border-gold/50 shadow-2xl bg-gradient-to-b from-navy-900/90 to-navy-950/95 space-y-5"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 inline-flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                  {s.badge}
+                </span>
+                <span className="text-xs text-gold font-semibold">Sky Limits Furniture</span>
+              </div>
+
+              <div>
+                <h2 className="font-display font-bold text-2xl text-sand-100">{s.name}</h2>
+                <p className="text-sm text-slate-300 mt-2 flex items-start gap-2">
+                  <span className="text-gold text-base">📍</span>
+                  <span>{s.address}</span>
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-700/60 text-xs">
+                <div className="p-3.5 rounded-xl bg-navy-950 border border-slate-700 space-y-1">
+                  <span className="text-slate-400 block font-medium">📞 Direct Helpline:</span>
+                  <div className="flex items-center gap-2 text-gold font-bold text-sm flex-wrap">
+                    <a href={`tel:${s.phone1}`} className="hover:underline">+91 {s.phone1}</a>
+                    <span className="text-slate-500">/</span>
+                    <a href={`tel:${s.phone2}`} className="hover:underline">+91 {s.phone2}</a>
+                  </div>
+                </div>
+                <div className="p-3.5 rounded-xl bg-navy-950 border border-slate-700 space-y-1">
+                  <span className="text-slate-400 block font-medium">🕒 Visiting Hours:</span>
+                  <span className="text-sand-100 font-bold text-sm block">{s.timings}</span>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap gap-3 pt-2">
+                <a
+                  href={`https://wa.me/91${s.phone1}?text=${encodeURIComponent(s.waMsg)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition-all shadow-lg flex items-center gap-2"
+                >
+                  💬 WhatsApp Showroom
                 </a>
-                <span className="text-slate-500">/</span>
-                <a href={`tel:${openStore.phone2}`} className="hover:underline">
-                  +91 {openStore.phone2}
+                <a
+                  href={`tel:${s.phone1}`}
+                  className="px-5 py-2.5 rounded-xl bg-gold hover:bg-gold-dark text-navy-900 font-bold text-xs transition-all shadow-lg shadow-gold/20 flex items-center gap-2"
+                >
+                  📞 Call Showroom
                 </a>
               </div>
             </div>
-            <div className="p-3.5 rounded-xl bg-navy-950 border border-slate-700 space-y-1">
-              <span className="text-slate-400 block font-medium">🕒 Visiting Hours:</span>
-              <span className="text-sand-100 font-bold text-sm block">
-                {openStore.timings}
-              </span>
-            </div>
-          </div>
+          ))}
+        </div>
 
-          <div className="flex flex-wrap gap-3 pt-2">
-            <a
-              href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20want%20to%20visit%20the%20Dream%20Comfort%20Visakhapatnam%20showroom%20at%20Railway%20New%20Colony."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all shadow-lg flex items-center gap-2"
-            >
-              <span>💬 WhatsApp Showroom (+91 99594 27831)</span>
-            </a>
-            <a
-              href={`tel:${openStore.phone1}`}
-              className="px-6 py-3 rounded-xl bg-gold hover:bg-gold-dark text-navy-900 font-bold text-xs sm:text-sm transition-all shadow-lg shadow-gold/20 flex items-center gap-2"
-            >
-              <span>📞 Call Showroom ({openStore.phone1})</span>
-            </a>
+        {/* MSME Badge */}
+        <div className="glass-card p-6 rounded-2xl border border-emerald-700/50 bg-gradient-to-r from-[#061a06] via-navy-900 to-[#061a06] flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+          <span className="text-4xl shrink-0">🏛️</span>
+          <div>
+            <p className="text-sm font-bold text-emerald-300 uppercase tracking-wider">
+              Officially Registered &amp; Verified under Udyam MSME
+            </p>
+            <p className="font-mono text-xl font-black text-emerald-400 mt-1 tracking-widest">
+              UDYAM-AP-10-0152030
+            </p>
+            <p className="text-xs text-slate-400 mt-1">
+              Government of India — Ministry of MSME — Andhra Pradesh
+            </p>
           </div>
         </div>
 
-        {/* Upcoming Cities Section - Clean 'Coming Soon' with NO fake addresses */}
-        <div className="space-y-4">
-          <div className="text-center">
-            <span className="text-xs font-bold text-gold uppercase tracking-wider">Expanding Across India</span>
-            <h3 className="font-display font-bold text-2xl text-sand-100 mt-1">
-              Upcoming Experience Centers
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {upcomingCities.map((u) => (
-              <div
-                key={u.city}
-                className="glass-card p-6 rounded-2xl border border-navy-700 bg-navy-950/70 text-center space-y-3 flex flex-col justify-between"
-              >
-                <div>
-                  <span className="px-3 py-1 rounded-full bg-gold/15 text-gold border border-gold/30 text-[10px] font-bold uppercase tracking-wider">
-                    Coming Soon
-                  </span>
-                  <h4 className="font-display font-bold text-xl text-sand-100 mt-3">
-                    {u.city}
-                  </h4>
-                  <p className="text-xs text-slate-400 mt-1">
-                    {u.state}
-                  </p>
-                </div>
-                <div className="pt-3 border-t border-slate-800 text-[11px] text-amber-300 font-medium">
-                  Experience Center Coming Soon
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Pure Furniture Experience Consultation Pitch */}
+        {/* Bottom CTA */}
         <div className="glass-card p-8 rounded-2xl border border-gold/30 text-center space-y-4">
           <h2 className="font-display text-2xl font-bold text-sand-100">
             Looking for Custom Woodwork or Interior Furnishing?
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto">
-            Schedule a personal gallery walkthrough with our master craftsmen or order bespoke solid wood furniture delivered to any pin code across India.
+            Schedule a personal gallery walkthrough with our master craftsmen or order bespoke solid wood furniture
+            delivered to any pin code across India.
           </p>
           <div className="flex flex-wrap gap-4 justify-center pt-2">
             <Link
@@ -145,7 +172,7 @@ export default function StoresPage() {
               Browse Catalog Online →
             </Link>
             <a
-              href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20want%20to%20schedule%20a%20private%20furniture%20consultation."
+              href="https://wa.me/919959427831?text=Hi,%20I%20want%20to%20schedule%20a%20private%20furniture%20consultation."
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 rounded-xl border border-emerald-500/50 text-emerald-400 hover:bg-emerald-950/40 font-semibold text-xs sm:text-sm transition-colors"

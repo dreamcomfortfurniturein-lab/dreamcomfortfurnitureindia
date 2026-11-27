@@ -17,6 +17,60 @@ export default function Home() {
       {/* 2. ARCHITECTURAL LIVING ROOM HERO WITH INTERACTIVE HOTSPOT PINS */}
       <HeroHotspotBanner />
 
+      {/* 🎄 CHRISTMAS FESTIVE OFFERS SECTION */}
+      <section
+        className="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 text-center relative overflow-hidden"
+        style={{ background: "linear-gradient(135deg,#0d2a0d 0%,#1a0505 50%,#0d2a0d 100%)" }}
+      >
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              "radial-gradient(ellipse at 50% 50%, rgba(212,175,55,0.07) 0%, transparent 70%)",
+          }}
+        />
+        <div className="max-w-3xl mx-auto space-y-5 relative">
+          <div className="flex items-center justify-center gap-3 text-4xl">
+            <span>🎄</span><span>❄️</span><span>🎄</span>
+          </div>
+          <span
+            className="inline-block px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest border"
+            style={{ background: "rgba(212,175,55,0.15)", borderColor: "rgba(212,175,55,0.4)", color: "#D4AF37" }}
+          >
+            Festive Season 2024
+          </span>
+          <h2 className="font-display text-3xl sm:text-5xl font-black leading-tight" style={{ color: "#FDFAF3" }}>
+            🎁 Christmas Offers Coming Soon!
+          </h2>
+          <p className="text-sm sm:text-base leading-relaxed" style={{ color: "#c8c0a8" }}>
+            Exclusive festive deals on luxury sofas and handcrafted furniture at our{" "}
+            <strong style={{ color: "#D4AF37" }}>Visakhapatnam showrooms</strong>. Visit{" "}
+            <strong style={{ color: "#D4AF37" }}>Railway New Colony</strong> &amp;{" "}
+            <strong style={{ color: "#D4AF37" }}>Madhurawada</strong> — walk in and experience the magic
+            of solid wood craftsmanship, gifted with the warmth of the holidays.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+            <Link
+              href="/stores"
+              className="w-full sm:w-auto px-8 py-3.5 rounded-full font-bold text-sm shadow-xl transition-all"
+              style={{ background: "#D4AF37", color: "#111111" }}
+            >
+              Visit Our Showrooms →
+            </Link>
+            <a
+              href="https://wa.me/919959427831?text=Hi,%20I%20want%20to%20know%20about%20your%20Christmas%20furniture%20offers."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto px-8 py-3.5 rounded-full font-bold text-sm transition-all flex items-center justify-center gap-2"
+              style={{ background: "#166534", color: "#fff" }}
+            >
+              💬 WhatsApp for Offers
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* 3. ROOM CATEGORIES GRID (LIVING, BEDROOM, DINING & BAR, HOME OFFICE) */}
       <RoomCategoriesGrid />
 
@@ -52,11 +106,11 @@ export default function Home() {
         <FAQAccordion />
       </div>
 
-      {/* 8. SHOWROOM EXPERIENCE & ARCHITECTURAL CONSULTATION BANNER */}
+      {/* 7. SHOWROOM EXPERIENCE & ARCHITECTURAL CONSULTATION BANNER */}
       <section className="py-16 sm:py-20 bg-gradient-to-br from-[#1A3A2A] via-[#111812] to-[#1A3A2A] text-white border-t border-[#D4AF37]/30">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/40 text-[#D4AF37] text-xs font-bold tracking-wider uppercase">
-            Visakhapatnam Experience Center & Pan-India Workshop
+            Railway New Colony &amp; Madhurawada · Visakhapatnam
           </span>
 
           <h2 className="font-display text-3xl sm:text-5xl font-black text-[#FBFBFA] leading-tight">
@@ -64,7 +118,8 @@ export default function Home() {
           </h2>
 
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Touch and feel our hand-carved solid CP Teak and Sheesham timber, or consult with Master Craftsman Pranay for bespoke dimensions and blueprint commissions.
+            Touch and feel our hand-carved solid CP Teak and Sheesham timber at our two Visakhapatnam showrooms —
+            Sky Limits Furniture, serving the city since 2013.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
@@ -75,7 +130,7 @@ export default function Home() {
               Explore Full Furniture Catalog →
             </Link>
             <a
-              href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20would%20like%20to%20discuss%20custom%20solid%20wood%20furniture."
+              href="https://wa.me/919959427831?text=Hi,%20I%20would%20like%20to%20visit%20your%20Visakhapatnam%20showroom."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-all shadow-lg flex items-center justify-center gap-2"
@@ -87,7 +142,7 @@ export default function Home() {
               href="/stores"
               className="w-full sm:w-auto px-7 py-3.5 rounded-full border border-stone-500 hover:border-white text-white font-medium text-sm transition-all"
             >
-              Showroom Locations & Directions
+              Showroom Locations &amp; Directions
             </Link>
           </div>
         </div>

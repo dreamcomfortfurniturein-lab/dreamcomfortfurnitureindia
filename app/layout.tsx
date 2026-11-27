@@ -6,6 +6,9 @@ import CartDrawer from "./cart-drawer";
 import LuxuryHeader from "./luxury-header";
 import LuxuryFooter from "./luxury-footer";
 import DesignAssistantWidget from "./design-assistant-widget";
+import ChristmasSnowfall from "./christmas-snowfall";
+import ChristmasMusicPlayer from "./christmas-music-player";
+import ChristmasBanner from "./christmas-banner";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -42,6 +45,9 @@ export default function RootLayout({
         className={`${fraunces.variable} ${inter.variable} font-body bg-[#FBFBFA] text-[#111111] min-h-screen flex flex-col antialiased selection:bg-[#D4AF37] selection:text-white`}
       >
         <CartProvider>
+          {/* 🎄 Festive Christmas Banner */}
+          <ChristmasBanner />
+
           {/* Modern Luxury Header & Navigation */}
           <LuxuryHeader />
 
@@ -56,6 +62,12 @@ export default function RootLayout({
 
           {/* Interactive Special Rooms Design Assistant */}
           <DesignAssistantWidget />
+
+          {/* 🎄 Christmas Snowfall (pointer-events:none canvas overlay) */}
+          <ChristmasSnowfall />
+
+          {/* 🎵 Christmas Music Player (floating widget) */}
+          <ChristmasMusicPlayer />
         </CartProvider>
       </body>
     </html>
