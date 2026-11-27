@@ -19,7 +19,7 @@ const categories: CategoryCard[] = [
     tagline: "Curated Teak Sofas, Loungers & Haveli Center Tables",
     image: "/hero-luxury-living-room.jpg",
     count: "34 Exclusive Pieces",
-    highlights: ["Grade-A CP Teak & Sheesham", "Belgian Stain-Resistant Velvet", "10-Year Termite Warranty"],
+    highlights: ["Grade-A CP Teak & Sheesham", "Belgian Stain-Resistant Velvet", "5-Year Body & Foam Guarantee"],
     link: "/products?category=Living Room",
   },
   {
@@ -73,7 +73,7 @@ export default function RoomCategoriesGrid() {
           className="self-start md:self-end px-6 py-2.5 rounded-full border border-[#1A3A2A] text-[#1A3A2A] hover:bg-[#1A3A2A] hover:text-[#FBFBFA] font-semibold text-xs sm:text-sm transition-all duration-300 shadow-sm flex items-center gap-2"
         >
           <span>See All Categories</span>
-          <span className="text-[#D4AF37]">→</span>
+          <span className="text-[#D4AF37]">â†’</span>
         </Link>
       </div>
 
@@ -121,7 +121,7 @@ export default function RoomCategoriesGrid() {
                 <div className="space-y-1.5 pt-1">
                   {cat.highlights.map((h, i) => (
                     <div key={i} className="flex items-center gap-2 text-[11px] text-[#222222]">
-                      <span className="text-[#D4AF37] text-xs leading-none">✦</span>
+                      <span className="text-[#D4AF37] text-xs leading-none">âœ¦</span>
                       <span>{h}</span>
                     </div>
                   ))}
@@ -132,7 +132,7 @@ export default function RoomCategoriesGrid() {
               <div className="mt-5 pt-3.5 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-[#1A3A2A] group-hover:text-[#D4AF37] transition-colors">
                 <span>View Full Collection</span>
                 <span className="transform group-hover:translate-x-1 transition-transform">
-                  →
+                  â†’
                 </span>
               </div>
             </div>

@@ -57,12 +57,12 @@ ${formData.notes ? `📝 Details: ${formData.notes}` : ""}`;
     },
     {
       icon: "🛡️",
-      title: "10-Year Anti-Termite Guarantee",
+      title: "5-year body & foam guarantee",
       desc: "Every piece undergoes 3-stage vacuum pressure treatment against wood borers and coastal moisture.",
     },
     {
       icon: "🚚",
-      title: "White-Glove Pan-India Delivery",
+      title: " Visakhapatnam Delivery",
       desc: "Trained carpenters deliver, assemble, and place your furniture in your room of choice anywhere in India.",
     },
   ];
@@ -79,7 +79,7 @@ ${formData.notes ? `📝 Details: ${formData.notes}` : ""}`;
             Custom Solid Wood Furniture for Homes, Villas & Architects
           </h1>
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-            Skip middleman showroom markups. Order tailored CP Teak and Sheesham suites crafted directly in our solar-kiln facility with white-glove installation across India.
+            Skip middleman showroom markups. Order tailored CP Teak and Sheesham suites crafted directly in our solar-kiln facility with  installation across India.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2">
             <a

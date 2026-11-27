@@ -173,7 +173,7 @@ export default function AboutPage() {
           </div>
           <div className="glass-card p-6 rounded-2xl border border-navy-700 space-y-3 text-center">
             <span className="text-4xl block">🛡️</span>
-            <h3 className="font-display font-bold text-lg text-sand-100">10-Year Anti-Termite Guarantee</h3>
+            <h3 className="font-display font-bold text-lg text-sand-100">5-year body & foam guarantee</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
               Every timber piece undergoes vacuum pressure treatment with eco-friendly wood preservatives against borers
               and tropical humidity.

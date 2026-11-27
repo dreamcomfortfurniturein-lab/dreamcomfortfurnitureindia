@@ -26,22 +26,22 @@ export default function CraftsmanshipAbout() {
 
   const pillars = [
     {
-      icon: "🪵",
+      icon: "ðŸªµ",
       title: "100% Solid Heartwood",
       desc: "We strictly never use MDF, particle boards, or hollow honeycombs. Only pure, seasoned Indian Teak and Sheesham.",
     },
     {
-      icon: "🛡️",
-      title: "10-Year Termite Warranty",
+      icon: "ðŸ›¡ï¸",
+      title: "5-Year Body & Foam Guarantee",
       desc: "Deep vacuum borate salt infusion shields every furniture piece against insects, borers, and climate degradation.",
     },
     {
-      icon: "🚚",
-      title: "White-Glove Pan-India Delivery",
+      icon: "ðŸšš",
+      title: "Delivery in Visakhapatnam",
       desc: "Packed in 5-ply reinforced wooden crates. Our carpenter team brings it inside, unboxes, and places it in your room.",
     },
     {
-      icon: "📐",
+      icon: "ðŸ“",
       title: "Bespoke Architectural Customization",
       desc: "Custom dimensions, fabric swatch matching, and tailor-made wood stains based on your architect's interior layout.",
     },
@@ -97,7 +97,7 @@ export default function CraftsmanshipAbout() {
 
                 <div className="mt-5 pt-4 border-t border-stone-800 flex items-center justify-between text-xs text-[#D4AF37] font-semibold">
                   <span>Artisan Detail</span>
-                  <span>✦</span>
+                  <span>âœ¦</span>
                 </div>
               </div>
             </div>
@@ -128,7 +128,7 @@ export default function CraftsmanshipAbout() {
                   href="/about"
                   className="px-6 py-3 rounded-full bg-[#D4AF37] hover:bg-[#B38F24] text-[#111111] font-bold text-xs sm:text-sm transition-all shadow-md"
                 >
-                  Read Our Heritage Story →
+                  Read Our Heritage Story â†’
                 </Link>
                 <Link
                   href="/stores"

@@ -35,19 +35,19 @@ export default function LuxuryHeader() {
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] animate-ping shrink-0" />
             <span className="truncate">
-              Direct From Workshop: 100% Solid CP Teak & Sheesham • 10-Yr Guarantee • Pan-India White-Glove Delivery
+              Direct From Workshop: 100% Solid CP Teak & Sheesham • 5-Yr Body & Foam Guarantee • Delivery in Visakhapatnam
             </span>
           </div>
 
           <div className="flex items-center gap-4 text-[11px] shrink-0 font-medium">
-            <span className="hidden md:inline text-stone-400">Currency: ₹ INR</span>
+            <span className="hidden md:inline text-stone-400">Currency: â‚¹ INR</span>
             <a
               href="https://wa.me/919959427831"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#D4AF37] hover:text-[#F7E7A9] font-semibold transition-colors flex items-center gap-1"
             >
-              <span>💬 Showroom Desk: +91 99594 27831</span>
+              <span>ðŸ’¬ Showroom Desk: +91 99594 27831</span>
             </a>
           </div>
         </div>
@@ -135,9 +135,9 @@ export default function LuxuryHeader() {
               aria-label="Open mobile menu"
             >
               {mobileMenuOpen ? (
-                <span className="text-xl font-bold">✕</span>
+                <span className="text-xl font-bold">âœ•</span>
               ) : (
-                <span className="text-xl">☰</span>
+                <span className="text-xl">â˜°</span>
               )}
             </button>
           </div>
@@ -174,7 +174,7 @@ export default function LuxuryHeader() {
         {/* Wishlist Notification Toast */}
         {showWishlistToast && (
           <div className="absolute top-full right-6 mt-2 px-4 py-2.5 rounded-xl bg-[#1A3A2A] text-white text-xs font-semibold shadow-xl border border-[#D4AF37]/50 flex items-center gap-2 animate-bounce">
-            <span className="text-[#D4AF37]">♥</span>
+            <span className="text-[#D4AF37]">â™¥</span>
             <span>You have {wishlistCount} luxury pieces saved in your Wishlist!</span>
           </div>
         )}

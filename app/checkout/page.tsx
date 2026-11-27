@@ -111,7 +111,7 @@ export default function CheckoutPage() {
             </div>
             <div className="flex justify-between">
               <span className="text-slate-400">Delivery Status:</span>
-              <span className="text-emerald-400 font-bold">Preparing for White-Glove Dispatch</span>
+              <span className="text-emerald-400 font-bold">Preparing for  Dispatch</span>
             </div>
             <div className="flex justify-between">
               <span className="text-slate-400">Delivery Address:</span>
@@ -151,7 +151,7 @@ export default function CheckoutPage() {
         <div>
           <h1 className="font-display text-3xl font-bold text-sand-100">Checkout & Dispatch</h1>
           <p className="text-xs text-slate-400 mt-1">
-            White-glove doorstep delivery and complimentary furniture installation across India.
+             doorstep delivery and complimentary furniture installation across India.
           </p>
         </div>
 
@@ -285,7 +285,7 @@ export default function CheckoutPage() {
 
               <div className="p-3 rounded-lg bg-navy-950 text-[11px] text-slate-400 space-y-1">
                 <p>✓ 100% Secure 256-bit Encrypted Payments (UPI, Cards, NetBanking)</p>
-                <p>✓ 10-Year Solid Wood Warranty & Transit Insurance Included</p>
+                <p>✓ 5-Year Body & Foam Guarantee & Transit Insurance Included</p>
               </div>
             </div>
           </div>

@@ -29,21 +29,21 @@ export default function LuxuryFooter() {
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed max-w-sm">
               <em>&ldquo;Where dreams meet comfort.&rdquo;</em> Handcrafting timeless solid Sheesham &amp; CP Teak
               furniture for Indian homes, luxury villas, and architectural spaces. Direct from certified
-              solar-kiln workshops with a 10-year anti-termite guarantee and white-glove doorstep delivery.
+              solar-kiln workshops with a 5-year body & foam guarantee. Delivery available in Visakhapatnam.
             </p>
 
             <div className="p-3.5 rounded-2xl bg-[#1A3A2A]/40 border border-[#D4AF37]/25 space-y-1.5">
               <div className="flex items-center gap-2 text-xs font-bold text-[#D4AF37]">
-                <span>✓ 100% Solid Seasoned Wood Certified</span>
+                <span>âœ“ 100% Solid Seasoned Wood Certified</span>
               </div>
               <p className="text-[11px] text-stone-400">
-                Zero MDF or synthetic core boards • Handcrafted with traditional mortise &amp; tenon joinery in Visakhapatnam.
+                Zero MDF or synthetic core boards â€¢ Handcrafted with traditional mortise &amp; tenon joinery in Visakhapatnam.
               </p>
             </div>
 
             {/* MSME Udyam Badge */}
             <div className="p-3 rounded-2xl bg-[#0a1f0a] border border-emerald-700/40 flex items-start gap-2.5">
-              <span className="text-emerald-400 text-xl shrink-0">🏛️</span>
+              <span className="text-emerald-400 text-xl shrink-0">ðŸ›ï¸</span>
               <div>
                 <p className="text-[11px] font-bold text-emerald-300 leading-snug">
                   Officially Registered &amp; Verified under Udyam MSME
@@ -67,7 +67,7 @@ export default function LuxuryFooter() {
                   className="w-8 h-8 rounded-full bg-stone-800 hover:bg-[#1A3A2A] hover:text-[#D4AF37] flex items-center justify-center transition-colors"
                   title="Instagram"
                 >
-                  📸
+                  ðŸ“¸
                 </a>
                 <a
                   href="https://youtube.com"
@@ -76,7 +76,7 @@ export default function LuxuryFooter() {
                   className="w-8 h-8 rounded-full bg-stone-800 hover:bg-[#1A3A2A] hover:text-[#D4AF37] flex items-center justify-center transition-colors"
                   title="YouTube"
                 >
-                  ▶
+                  â–¶
                 </a>
                 <a
                   href="https://facebook.com"
@@ -94,7 +94,7 @@ export default function LuxuryFooter() {
                   className="w-8 h-8 rounded-full bg-[#1A3A2A] text-emerald-400 hover:text-emerald-300 flex items-center justify-center transition-colors font-bold"
                   title="WhatsApp"
                 >
-                  💬
+                  ðŸ’¬
                 </a>
               </div>
             </div>
@@ -152,12 +152,12 @@ export default function LuxuryFooter() {
               </li>
               <li>
                 <Link href="/about" className="hover:text-[#D4AF37] transition-colors">
-                  10-Year Anti-Termite Warranty Policy
+                  5-Year Body & Foam Guarantee
                 </Link>
               </li>
               <li>
                 <Link href="/about" className="hover:text-[#D4AF37] transition-colors">
-                  Pan-India Delivery &amp; Assembly
+                  Delivery in Visakhapatnam
                 </Link>
               </li>
               <li>
@@ -178,7 +178,7 @@ export default function LuxuryFooter() {
             </ul>
           </div>
 
-          {/* Store Locations — both Vizag showrooms (Col 4 - 3 cols) */}
+          {/* Store Locations â€” both Vizag showrooms (Col 4 - 3 cols) */}
           <div className="lg:col-span-3 space-y-3.5">
             <h4 className="font-display text-sm font-bold text-white uppercase tracking-wider">
               Visit Our Showrooms
@@ -187,16 +187,16 @@ export default function LuxuryFooter() {
               {/* Sky Limits Heritage */}
               <div className="p-2.5 rounded-xl bg-[#1A3A2A]/30 border border-[#D4AF37]/20">
                 <p className="text-[11px] font-bold text-[#D4AF37] mb-1">
-                  🏡 Sky Limits Furniture (Est. 2013)
+                  ðŸ¡ Sky Limits Furniture (Est. 2013)
                 </p>
                 <p className="text-[11px] text-stone-400">
-                  Family legacy brand — trusted by Visakhapatnam for over a decade.
+                  Family legacy brand â€” trusted by Visakhapatnam for over a decade.
                 </p>
               </div>
 
               {/* Showroom 1 */}
               <p className="flex items-start gap-2">
-                <span className="text-[#D4AF37] text-sm shrink-0">📍</span>
+                <span className="text-[#D4AF37] text-sm shrink-0">ðŸ“</span>
                 <span>
                   <strong className="text-white block">Railway New Colony Showroom</strong>
                   Opposite HDFC Bank, Above ORA Motors, Visakhapatnam, Andhra Pradesh
@@ -205,7 +205,7 @@ export default function LuxuryFooter() {
 
               {/* Showroom 2 */}
               <p className="flex items-start gap-2">
-                <span className="text-[#D4AF37] text-sm shrink-0">📍</span>
+                <span className="text-[#D4AF37] text-sm shrink-0">ðŸ“</span>
                 <span>
                   <strong className="text-white block">Madhurawada Showroom</strong>
                   Madhurawada, Visakhapatnam, Andhra Pradesh
@@ -213,7 +213,7 @@ export default function LuxuryFooter() {
               </p>
 
               <p className="flex items-center gap-2">
-                <span className="text-emerald-400">💬</span>
+                <span className="text-emerald-400">ðŸ’¬</span>
                 <a
                   href="https://wa.me/919959427831"
                   target="_blank"
@@ -224,7 +224,7 @@ export default function LuxuryFooter() {
                 </a>
               </p>
               <p className="flex items-center gap-2">
-                <span className="text-[#D4AF37]">✉️</span>
+                <span className="text-[#D4AF37]">âœ‰ï¸</span>
                 <a
                   href="mailto:dreamcomfortfurnitureindia@gmail.com"
                   className="hover:text-[#D4AF37] transition-colors"
@@ -267,16 +267,16 @@ export default function LuxuryFooter() {
           <div className="flex items-center gap-4 text-xs text-stone-400 text-center md:text-right">
             <div>
               <span className="block font-bold text-white">100% Insured Transit</span>
-              <span className="text-[11px] text-stone-500">Pan-India Doorstep Replacement</span>
+              <span className="text-[11px] text-stone-500">Visakhapatnam Doorstep Service</span>
             </div>
             <div className="w-px h-8 bg-stone-800" />
             <div>
-              <span className="block font-bold text-white">10-Year Guarantee</span>
-              <span className="text-[11px] text-stone-500">Anti-Termite Certified</span>
+              <span className="block font-bold text-white">5-Year Guarantee</span>
+              <span className="text-[11px] text-stone-500">Body & Foam Certified</span>
             </div>
             <div className="w-px h-8 bg-stone-800" />
             <div>
-              <span className="block font-bold text-emerald-400 text-[11px]">🏛️ MSME Verified</span>
+              <span className="block font-bold text-emerald-400 text-[11px]">ðŸ›ï¸ MSME Verified</span>
               <span className="text-[11px] text-emerald-600 font-mono">UDYAM-AP-10-0152030</span>
             </div>
           </div>
@@ -285,12 +285,12 @@ export default function LuxuryFooter() {
         {/* Bottom Rights & Policy Links */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
           <p>
-            © {new Date().getFullYear()} Dream Comfort Furniture India. Handcrafted Solid Wood Luxury. All rights reserved.
+            Â© {new Date().getFullYear()} Dream Comfort Furniture India. Handcrafted Solid Wood Luxury. All rights reserved.
           </p>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
             <span className="hover:text-stone-300 cursor-pointer">Privacy Policy</span>
-            <span className="hover:text-stone-300 cursor-pointer">10-Year Warranty Terms</span>
-            <span className="hover:text-stone-300 cursor-pointer">Pan-India Shipping Policy</span>
+            <span className="hover:text-stone-300 cursor-pointer">5-Year Guarantee Terms</span>
+            <span className="hover:text-stone-300 cursor-pointer">Visakhapatnam Delivery Policy</span>
             <span className="hover:text-stone-300 cursor-pointer">Timber Seasoning Process</span>
           </div>
         </div>

@@ -13,7 +13,7 @@ const faqs: FAQItem[] = [
     category: "Custom Orders",
     question: "Do you offer customization for furniture dimensions and fabrics?",
     answer:
-      "Yes, absolutely. Since every piece is handcrafted in our dedicated workshop, we can customize dimensions to your exact architectural floor plan. You can choose from over 45+ luxury upholstery fabrics—including Belgian stain-resistant velvets, breathable natural linens, and pure top-grain leathers—as well as select bespoke wood polish tones (Natural Teak, Royal Walnut, Smoked Teak, or Dark Haveli). Simply share your floor plan or architect's render with our team via WhatsApp.",
+      "Yes, absolutely. Since every piece is handcrafted in our dedicated workshop, we can customize dimensions to your exact architectural floor plan. You can choose from over 45+ luxury upholstery fabricsâ€”including Belgian stain-resistant velvets, breathable natural linens, and pure top-grain leathersâ€”as well as select bespoke wood polish tones (Natural Teak, Royal Walnut, Smoked Teak, or Dark Haveli). Simply share your floor plan or architect's render with our team via WhatsApp.",
   },
   {
     category: "Materials & Quality",
@@ -23,15 +23,15 @@ const faqs: FAQItem[] = [
   },
   {
     category: "Shipping & Delivery",
-    question: "How does nationwide delivery and assembly work across India?",
+    question: "How does delivery and assembly work in Visakhapatnam?",
     answer:
-      "We provide safe, insured, white-glove delivery across 19,000+ pin codes in India. Your furniture is securely packed in 5-ply reinforced wooden crates with multi-layer high-density foam cushioning. Our specialized in-house carpentry team unpacks, positions, and fully assembles each piece inside your room of choice, and disposes of all packaging materials.",
+      "We provide safe, insured delivery in Visakhapatnam. Your furniture is securely packed and our specialized in-house carpentry team unpacks, positions, and fully assembles each piece inside your room of choice, and disposes of all packaging materials.",
   },
   {
     category: "Warranty & Returns",
     question: "What is your warranty and return policy?",
     answer:
-      "All Dream Comfort solid wood furniture comes with an industry-leading 10-Year Anti-Termite & Structural Guarantee. We provide free doorstep inspection, repair, or replacement in the rare event of structural or borer issues. Furthermore, we offer a 7-day doorstep inspection policy upon delivery to ensure 100% satisfaction before final sign-off.",
+      "All Dream Comfort solid wood furniture comes with an industry-leading 5-Year Body & Foam Guarantee. We provide free doorstep inspection, repair, or replacement in the rare event of structural or borer issues. Furthermore, we offer a 7-day doorstep inspection policy upon delivery to ensure 100% satisfaction before final sign-off.",
   },
   {
     category: "Visits & Experience",
@@ -65,7 +65,7 @@ export default function FAQAccordion() {
           Queries & Buying Guide
         </h2>
         <p className="text-[#555555] text-sm sm:text-base mt-2.5">
-          Everything you need to know about our solid wood craftsmanship, bespoke dimensions, and white-glove doorstep delivery.
+          Everything you need to know about our solid wood craftsmanship, bespoke dimensions, and doorstep delivery in Visakhapatnam.
         </p>
       </div>
 
@@ -109,7 +109,7 @@ export default function FAQAccordion() {
                       : "bg-stone-100 text-stone-600"
                   }`}
                 >
-                  ▼
+                  â–¼
                 </div>
               </button>
 
@@ -127,7 +127,7 @@ export default function FAQAccordion() {
                       rel="noopener noreferrer"
                       className="text-emerald-700 hover:text-emerald-800 font-semibold flex items-center gap-1"
                     >
-                      <span>💬 Ask Master Artisan</span>
+                      <span>ðŸ’¬ Ask Master Artisan</span>
                     </a>
                   </div>
                 </div>
@@ -153,7 +153,7 @@ export default function FAQAccordion() {
           rel="noopener noreferrer"
           className="shrink-0 px-5 py-2.5 rounded-full bg-[#1A3A2A] text-[#FBFBFA] font-medium text-xs hover:bg-[#111812] transition-colors shadow"
         >
-          WhatsApp Your Blueprint →
+          WhatsApp Your Blueprint â†’
         </a>
       </div>
     </section>
