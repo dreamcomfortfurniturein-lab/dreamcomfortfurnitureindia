@@ -33,23 +33,23 @@ const DEFAULT_VERTICAL_VIDEOS = [
 ];
 
 const DEFAULT_LANDSCAPE_POSTER: PosterConfig = {
-  badge: "New Collection 2026",
+  badge: "✦ New Collection 2026",
   tag: "100% Solid Teakwood",
   title: "Bedrooms, reimagined.",
   subtitle:
-    "The Hollow edit just landed handcrafted low-platform teakwood and moisture-resistant wood frames in deep ink and warm walnut.",
-  ctaText: "Shop The Edit",
+    "The Hollow edit just landed — handcrafted low-platform teakwood and moisture-resistant wood frames in deep ink and warm walnut.",
+  ctaText: "Shop The Edit →",
   ctaLink: "/products?category=Bedroom Sets",
   imageUrl: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
 };
 
 const DEFAULT_VERTICAL_POSTER: PosterConfig = {
-  badge: "Mobile & Reels Exclusive",
+  badge: "✦ Mobile & Reels Exclusive",
   tag: "Artisan Handcrafted",
   title: "Living Luxury, redefined.",
   subtitle:
     "Royal Sheesham 7-seater suite tailored for compact & grand spaces alike with 5-year body & foam guarantee.",
-  ctaText: "Explore Living Sets",
+  ctaText: "Explore Living Sets →",
   ctaLink: "/products?category=Living Room",
   imageUrl: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
 };
@@ -117,7 +117,7 @@ export default function FrontSplitHero({
                   : "text-sand-300 hover:text-sand-100"
               }`}
             >
-              <span>ðŸ–¥ï¸</span>
+              <span>🖥️</span>
               <span>Landscape (16:9)</span>
             </button>
 
@@ -133,7 +133,7 @@ export default function FrontSplitHero({
                   : "text-sand-300 hover:text-sand-100"
               }`}
             >
-              <span>ðŸ“±</span>
+              <span>📱</span>
               <span>Vertical / Reels (9:16)</span>
             </button>
           </div>
@@ -144,7 +144,8 @@ export default function FrontSplitHero({
             href="/upload"
             className="text-gold hover:underline flex items-center gap-1 text-[11px] sm:text-xs"
           >
-            <span>Add from Phone</span>
+            <span>📱 Add from Phone</span>
+            <span>↗</span>
           </Link>
         </div>
       </div>
@@ -185,6 +186,7 @@ export default function FrontSplitHero({
           {/* Top Row: Orientation & Call Tag */}
           <div className="relative z-20 flex items-start justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sand-50/90 text-navy-900 text-xs font-bold shadow-md tracking-wide">
+              <span>✦</span>
               <span>{isVertical ? "Vertical Reels Edit" : "Festive & Showroom Edit"}</span>
             </span>
 
@@ -203,7 +205,7 @@ export default function FrontSplitHero({
                 aria-label={muted ? "Unmute video" : "Mute video"}
                 className="bg-black/60 hover:bg-black/80 backdrop-blur-md border border-white/20 text-white text-xs px-3 py-1.5 rounded-full transition-all flex items-center gap-1.5"
               >
-                <span>{muted ? "ðŸ”‡" : "ðŸ”Š"}</span>
+                <span>{muted ? "🔇" : "🔊"}</span>
                 <span className="hidden sm:inline">{muted ? "Unmute" : "Mute"}</span>
               </button>
             </div>
@@ -218,6 +220,7 @@ export default function FrontSplitHero({
                 aria-label="Previous video"
                 className="pointer-events-auto w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-all opacity-0 group-hover:opacity-100"
               >
+                ‹
               </button>
               <button
                 type="button"
@@ -225,6 +228,7 @@ export default function FrontSplitHero({
                 aria-label="Next video"
                 className="pointer-events-auto w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-all opacity-0 group-hover:opacity-100"
               >
+                ›
               </button>
             </div>
           )}
@@ -245,7 +249,7 @@ export default function FrontSplitHero({
             </div>
 
             <p className="text-xs sm:text-sm text-sand-200/90 max-w-md font-normal leading-relaxed drop-shadow">
-              Festive-ready furniture, finished by hand in Vizag delivered in Visakhapatnam.
+              Festive-ready furniture, finished by hand in Vizag — delivered in Visakhapatnam.
             </p>
 
             <div className="pt-2 flex items-center justify-between">
@@ -254,6 +258,7 @@ export default function FrontSplitHero({
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-sand-50 hover:bg-gold text-navy-900 font-bold text-xs sm:text-sm shadow-xl transition-all duration-300 transform hover:scale-[1.03]"
               >
                 <span>Shop the edit</span>
+                <span>→</span>
               </Link>
 
               {/* Indicator Dots */}
@@ -319,7 +324,8 @@ export default function FrontSplitHero({
           {/* Top Badge Row */}
           <div className="relative z-10 flex items-center justify-between">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-sand-50 text-xs font-semibold tracking-wide">
-              <span>{currentPoster.badge || "New Collection 2026"}</span>
+              <span>✦</span>
+              <span>{currentPoster.badge || "✦ New Collection 2026"}</span>
             </span>
 
             <span className="text-[11px] font-mono uppercase tracking-wider text-amber-300/80">
@@ -348,7 +354,7 @@ export default function FrontSplitHero({
               href={currentPoster.ctaLink || "/products"}
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-sand-50 hover:bg-gold text-navy-900 font-bold text-xs sm:text-sm shadow-xl transition-all duration-300 transform hover:scale-[1.03]"
             >
-              <span>{currentPoster.ctaText || "Shop The Edit"}</span>
+              <span>{currentPoster.ctaText || "Shop The Edit →"}</span>
             </Link>
           </div>
         </div>
@@ -360,7 +366,7 @@ export default function FrontSplitHero({
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 pt-1">
         <div className="bg-sand-50 text-navy-900 p-4 sm:p-5 rounded-2xl shadow-md border border-sand-200 flex flex-col justify-center transition-transform hover:-translate-y-0.5 duration-200">
           <div className="w-8 h-8 rounded-lg bg-emerald-500/15 flex items-center justify-center text-emerald-700 text-base mb-2">
-            ðŸšš
+            🚚
           </div>
           <h4 className="font-bold text-xs sm:text-sm text-navy-900">Free Shipping</h4>
           <p className="text-[11px] text-slate-600 mt-0.5">Delivery in Visakhapatnam</p>
@@ -368,13 +374,15 @@ export default function FrontSplitHero({
 
         <div className="bg-sand-50 text-navy-900 p-4 sm:p-5 rounded-2xl shadow-md border border-sand-200 flex flex-col justify-center transition-transform hover:-translate-y-0.5 duration-200">
           <div className="w-8 h-8 rounded-lg bg-amber-500/15 flex items-center justify-center text-amber-700 text-base mb-2">
-            ðŸ¡
+            🏡
           </div>
           <h4 className="font-bold text-xs sm:text-sm text-navy-900">1,200+ Homes</h4>
           <p className="text-[11px] text-slate-600 mt-0.5">Furnished with lasting care in Vizag</p>
         </div>
 
         <div className="bg-sand-50 text-navy-900 p-4 sm:p-5 rounded-2xl shadow-md border border-sand-200 flex flex-col justify-center transition-transform hover:-translate-y-0.5 duration-200">
+          <div className="w-8 h-8 rounded-lg bg-orange-500/15 flex items-center justify-center text-orange-700 text-base mb-2">
+            🪵
           </div>
           <h4 className="font-bold text-xs sm:text-sm text-navy-900">Solid Timber</h4>
           <p className="text-[11px] text-slate-600 mt-0.5">No flat-pack shortcuts or low-grade ply</p>
@@ -382,7 +390,7 @@ export default function FrontSplitHero({
 
         <div className="bg-sand-50 text-navy-900 p-4 sm:p-5 rounded-2xl shadow-md border border-sand-200 flex flex-col justify-center transition-transform hover:-translate-y-0.5 duration-200">
           <div className="w-8 h-8 rounded-lg bg-rose-500/15 flex items-center justify-center text-rose-700 text-base mb-2">
-            ðŸ›¡ï¸
+            🛡️
           </div>
           <h4 className="font-bold text-xs sm:text-sm text-navy-900">5-Year Guarantee</h4>
           <p className="text-[11px] text-slate-600 mt-0.5">Body & foam guaranteed 5 years</p>

@@ -76,7 +76,7 @@ export default function CustomerPortalPage() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-2xl bg-navy-950 border border-gold/20 text-xs">
           <div className="flex items-center gap-2 flex-wrap">
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[11px] font-semibold">
-            Customer Rewards & Loyalty Hub
+              ● Customer Rewards & Loyalty Hub
             </span>
             <span className="text-sand-300/70">
               Signed in as: <strong className="text-gold font-semibold">{firstName}</strong>{" "}
@@ -89,7 +89,7 @@ export default function CustomerPortalPage() {
               href="/products"
               className="px-3 py-1.5 rounded-xl bg-gold/20 hover:bg-gold/30 text-gold border border-gold/40 text-xs font-semibold transition-all flex items-center gap-1.5"
             >
-              <span>ðŸ›‹ï¸</span>
+              <span>🛋️</span>
               <span>Shop Collections</span>
             </Link>
 
@@ -113,6 +113,7 @@ export default function CustomerPortalPage() {
           <div className="p-4 rounded-2xl bg-gradient-to-r from-navy-950 via-navy-900 to-navy-950 border border-gold/40 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-gold/20 text-gold flex items-center justify-center text-xl shrink-0 border border-gold/40">
+                ✉️
               </div>
               <div>
                 <span className="text-xs uppercase tracking-wider text-gold font-bold block">
@@ -133,7 +134,7 @@ export default function CustomerPortalPage() {
               rel="noreferrer"
               className="px-4 py-2 rounded-xl gold-gradient-bg text-navy-900 font-bold text-xs shrink-0 hover:brightness-110 shadow flex items-center justify-center gap-1.5 whitespace-nowrap"
             >
-              <span>Open Welcome Letter in Gmail</span>
+              <span>Open Welcome Letter in Gmail ↗</span>
             </a>
           </div>
         )}
@@ -145,14 +146,14 @@ export default function CustomerPortalPage() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 relative z-10">
             <div className="space-y-2">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/20 text-gold border border-gold/40 text-xs font-semibold">
-                <span>ðŸ›ï¸</span>
+                <span>🛍️</span>
                 <span>Customer Loyalty & Offers Portal</span>
               </div>
               <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-white">
                 Welcome, {firstName}!
               </h1>
               <p className="text-xs sm:text-sm text-sand-300/80 max-w-2xl leading-relaxed">
-                Welcome to your private customer rewards hub. Browse active festive discount vouchers, consult with our master artisans, and explore authentic solid teakwood.
+                Welcome to your private customer rewards hub. Browse active festive discount vouchers, consult with our master artisans, and explore authentic solid teakwood and sheesham furniture.
               </p>
             </div>
 
@@ -161,7 +162,7 @@ export default function CustomerPortalPage() {
                 href="/products"
                 className="gold-gradient-bg text-navy-900 font-bold px-6 py-3 rounded-xl text-xs sm:text-sm hover:brightness-110 shadow-lg shadow-gold/20 text-center transition-all"
               >
-                Browse Furniture Catalog
+                Browse Furniture Catalog →
               </Link>
               <a
                 href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20am%20logged%20into%20my%20Dream%20Comfort%20account%20and%20would%20like%20to%20discuss%20custom%20furniture."
@@ -169,7 +170,7 @@ export default function CustomerPortalPage() {
                 rel="noreferrer"
                 className="bg-navy-800 text-sand-200 border border-gold/30 hover:border-gold px-5 py-3 rounded-xl text-xs sm:text-sm text-center transition-all flex items-center justify-center gap-2"
               >
-                <span>WhatsApp Concierge</span>
+                <span>💬 WhatsApp Concierge</span>
               </a>
             </div>
           </div>
@@ -222,7 +223,7 @@ export default function CustomerPortalPage() {
                     </p>
 
                     <div className="text-[11px] text-sand-300/60">
-                      Minimum order: {offer.minOrder.toLocaleString()} Category: {offer.category}
+                      Minimum order: ₹{offer.minOrder.toLocaleString()} • Category: {offer.category}
                     </div>
                   </div>
 
@@ -239,7 +240,7 @@ export default function CustomerPortalPage() {
                           : "gold-gradient-bg text-navy-900 hover:brightness-110 shadow-md shadow-gold/20"
                       }`}
                     >
-                      {copiedCode === offer.code ? "Copied" : "Copy Code"}
+                      {copiedCode === offer.code ? "Copied ✓" : "Copy Code"}
                     </button>
                   </div>
                 </div>
@@ -260,6 +261,7 @@ export default function CustomerPortalPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
             <div className="p-4 rounded-2xl bg-navy-900 border border-gold/20 space-y-1.5">
+              <span className="text-lg">🪵</span>
               <strong className="text-sand-100 block font-semibold">1. Solar Kiln Seasoning</strong>
               <p className="text-sand-300/70 text-[11px]">
                 45-day solar drying ensures 8-10% core moisture, preventing seasonal warping in Indian climates.
@@ -267,7 +269,7 @@ export default function CustomerPortalPage() {
             </div>
 
             <div className="p-4 rounded-2xl bg-navy-900 border border-gold/20 space-y-1.5">
-              <span className="text-lg">ðŸªš</span>
+              <span className="text-lg">🪚</span>
               <strong className="text-sand-100 block font-semibold">2. Master Artisan Carving</strong>
               <p className="text-sand-300/70 text-[11px]">
                 Traditional mortise-and-tenon joints combined with hand-chiseled floral floral crests.
@@ -275,7 +277,7 @@ export default function CustomerPortalPage() {
             </div>
 
             <div className="p-4 rounded-2xl bg-navy-900 border border-gold/20 space-y-1.5">
-              <span className="text-lg">ðŸ›¡ï¸</span>
+              <span className="text-lg">🛡️</span>
               <strong className="text-sand-100 block font-semibold">3. Wood Treatment</strong>
               <p className="text-sand-300/70 text-[11px]">
                 3-stage chemical vacuum infusion backed by our official 5-year body & foam guarantee.
@@ -283,7 +285,7 @@ export default function CustomerPortalPage() {
             </div>
 
             <div className="p-4 rounded-2xl bg-navy-900 border border-gold/20 space-y-1.5">
-              <span className="text-lg">ðŸšš</span>
+              <span className="text-lg">🚚</span>
               <strong className="text-sand-100 block font-semibold">4.  Installation</strong>
               <p className="text-sand-300/70 text-[11px]">
                 Doorstep delivery, room placement, and hydraulic assembly handled by our trained carpenters.
@@ -305,7 +307,7 @@ export default function CustomerPortalPage() {
               href="/business-plan"
               className="px-6 py-3 rounded-xl gold-gradient-bg text-navy-900 font-bold text-xs sm:text-sm hover:brightness-110 shadow"
             >
-              Request Custom Woodwork Quote
+              Request Custom Woodwork Quote →
             </Link>
             <a
               href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20have%20floor%20plan%20measurements%20and%20want%20to%20order%20custom%20furniture."
@@ -313,7 +315,7 @@ export default function CustomerPortalPage() {
               rel="noreferrer"
               className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all shadow flex items-center gap-2"
             >
-              <span>WhatsApp Master Artisan (9959427831)</span>
+              <span>💬 WhatsApp Master Artisan (9959427831)</span>
             </a>
           </div>
         </section>

@@ -26,19 +26,23 @@ export default function CraftsmanshipAbout() {
 
   const pillars = [
     {
+      icon: "🪵",
       title: "100% Solid Heartwood",
-      desc: "We strictly never use MDF, particle boards, or hollow honeycombs. Only pure, seasoned Indian Teak",
+      desc: "We strictly never use MDF, particle boards, or hollow honeycombs. Only pure, seasoned Indian Teak and Sheesham.",
     },
     {
+      icon: "🛡️",
       title: "5-Year Body & Foam Guarantee",
       desc: "Deep vacuum borate salt infusion shields every furniture piece against insects, borers, and climate degradation.",
     },
     {
+      icon: "🚚",
       title: "Delivery in Visakhapatnam",
       desc: "Packed in 5-ply reinforced wooden crates. Our carpenter team brings it inside, unboxes, and places it in your room.",
     },
     {
-     title: "Bespoke Architectural Customization",
+      icon: "📐",
+      title: "Bespoke Architectural Customization",
       desc: "Custom dimensions, fabric swatch matching, and tailor-made wood stains based on your architect's interior layout.",
     },
   ];
@@ -93,6 +97,7 @@ export default function CraftsmanshipAbout() {
 
                 <div className="mt-5 pt-4 border-t border-stone-800 flex items-center justify-between text-xs text-[#D4AF37] font-semibold">
                   <span>Artisan Detail</span>
+                  <span>✦</span>
                 </div>
               </div>
             </div>
@@ -115,7 +120,7 @@ export default function CraftsmanshipAbout() {
                 <strong className="text-white">Dream Comfort Furniture India</strong> bridges the gap between raw forest timber and refined interior architecture.
               </p>
               <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
-                Unlike modern mass retailers who rely on fragile particle-board veneers, our workshop in Visakhapatnam employs master woodcarvers who hand-shape solid Central Province (CP) Teak . Every single joint is carved using traditional mortise-and-tenon joints, delivering heirloom strength that endures through decades of family living.
+                Unlike modern mass retailers who rely on fragile particle-board veneers, our workshop in Visakhapatnam employs master woodcarvers who hand-shape solid Central Province (CP) Teak and Rajasthan Sheesham. Every single joint is carved using traditional mortise-and-tenon joints, delivering heirloom strength that endures through decades of family living.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-4">
@@ -123,7 +128,7 @@ export default function CraftsmanshipAbout() {
                   href="/about"
                   className="px-6 py-3 rounded-full bg-[#D4AF37] hover:bg-[#B38F24] text-[#111111] font-bold text-xs sm:text-sm transition-all shadow-md"
                 >
-                  Read Our Heritage Story
+                  Read Our Heritage Story →
                 </Link>
                 <Link
                   href="/stores"

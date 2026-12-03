@@ -83,13 +83,13 @@ export function TopAnnouncementBanner() {
     <div className="bg-gradient-to-r from-navy-950 via-gold/15 to-navy-950 border-b border-gold/30 py-2 px-4 text-center">
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
         <div className="flex items-center gap-2 text-sand-200">
-          <span className="text-gold font-bold">Dream Comfort Furniture:</span>
+          <span className="text-gold font-bold">✨ Dream Comfort Furniture:</span>
           {authUser ? (
             <span className="flex items-center gap-2 flex-wrap">
               <span>
                 Welcome, <strong className="text-gold font-bold">{firstName}</strong>!
               </span>
-              <span className="text-slate-300 hidden md:inline">100% Solid Teak & Sheesham Wood • 5-Year Body & Foam Guarantee</span>
+              <span className="text-slate-300 hidden md:inline">• 100% Solid Teak & Sheesham Wood • 5-Year Body & Foam Guarantee</span>
             </span>
           ) : (
             <span>Handcrafted Solid Teak & Sheesham Wood • 5-Year Body & Foam Guarantee • Delivery in Visakhapatnam</span>
@@ -104,8 +104,8 @@ export function TopAnnouncementBanner() {
                 className="gold-gradient-bg text-navy-900 font-bold px-3 py-1 rounded-lg text-[11px] hover:brightness-110 shadow-sm"
               >
                 {isSuperAdminEmail(authUser?.email)
-                  ? "Master Admin"
-                  : "My Customer Hub & Offers"}
+                  ? "Master Admin →"
+                  : "My Customer Hub & Offers →"}
               </Link>
               <button
                 onClick={handleLogout}
@@ -121,7 +121,7 @@ export function TopAnnouncementBanner() {
                 href="/products"
                 className="gold-gradient-bg text-navy-900 font-bold px-3 py-1 rounded-lg text-[11px] hover:brightness-110 shadow-sm"
               >
-                Explore Furniture Catalog
+                Explore Furniture Catalog →
               </Link>
               <Link
                 href="/login"
