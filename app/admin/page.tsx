@@ -15,7 +15,6 @@ import AssistantDelegationSection, { Assistant } from "./components/AssistantDel
 import {
   uploadMediaToCloudinary,
   parsePostimagesUrl,
-  getYouTubeVideoDetails,
   formatBytes,
   CLOUDINARY_CLOUD_NAME,
   CLOUDINARY_UPLOAD_PRESET,

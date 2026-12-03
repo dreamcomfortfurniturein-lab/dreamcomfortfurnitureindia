@@ -8,7 +8,7 @@ export default function FurnitureBudgetEstimator() {
   const [includeMasterBed, setIncludeMasterBed] = useState(true);
   const [includeGuestBed, setIncludeGuestBed] = useState(false);
   const [includeDining, setIncludeDining] = useState(true);
-  const [woodChoice, setWoodChoice] = useState<"teak" | "sheesham">("teak");
+  const [woodChoice, setWoodChoice] = useState<"teak">("teak");
 
   // Workshop direct prices vs Multi-brand retail showroom estimates
   let workshopTotal = 0;
@@ -66,21 +66,6 @@ export default function FurnitureBudgetEstimator() {
                   : "border-slate-700 bg-navy-950 text-slate-400 hover:border-slate-600"
               }`}
             >
-              <div className="text-sm">ðŸ‘‘ 100% Solid CP Teak (Sagwan)</div>
-              <div className="text-[10px] text-slate-400 mt-1">Rich golden-brown grains, maximum durability</div>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setWoodChoice("sheesham")}
-              className={`p-3.5 rounded-xl border text-xs font-bold text-left transition-all ${
-                woodChoice === "sheesham"
-                  ? "border-gold bg-gold/15 text-gold shadow-md"
-                  : "border-slate-700 bg-navy-950 text-slate-400 hover:border-slate-600"
-              }`}
-            >
-              <div className="text-sm">ðŸªµ Pure Seasoned Sheesham</div>
-              <div className="text-[10px] text-slate-400 mt-1">Dark heartwood, natural rustic elegance</div>
             </button>
           </div>
 
@@ -141,47 +126,47 @@ export default function FurnitureBudgetEstimator() {
               <div className="flex justify-between items-center text-slate-400">
                 <span>Multi-Brand Retail Showrooms:</span>
                 <span className="line-through text-slate-500 font-mono text-sm">
-                  â‚¹{showroomTotal.toLocaleString("en-IN")}
+                  {showroomTotal.toLocaleString("en-IN")}
                 </span>
               </div>
 
               <div className="flex justify-between items-center text-sand-100 font-semibold pt-2 border-t border-slate-800">
                 <span>Direct Workshop Price:</span>
                 <span className="text-xl font-bold text-gold font-mono">
-                  â‚¹{workshopTotal.toLocaleString("en-IN")}
+                  {workshopTotal.toLocaleString("en-IN")}
                 </span>
               </div>
 
               <div className="p-3.5 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 flex items-center justify-between font-bold text-xs mt-3">
                 <span>Your Workshop Savings:</span>
                 <span className="text-base text-emerald-400 font-mono">
-                  Save â‚¹{savings.toLocaleString("en-IN")} (~40%)
+                  Save {savings.toLocaleString("en-IN")} (~40%)
                 </span>
               </div>
             </div>
 
             <div className="space-y-1.5 text-[11px] text-slate-400 pt-2 border-t border-slate-800">
-              <p>âœ“ 5-Year Body & Foam Guarantee included</p>
-              <p>âœ“ Delivery & Carpenter Assembly in Visakhapatnam</p>
-              <p>âœ“ Zero Middleman Distributor Margins or Commissions</p>
+              <p>5-Year Body & Foam Guarantee included</p>
+              <p>Delivery & Carpenter Assembly in Visakhapatnam</p>
+              <p>Zero Middleman Distributor Margins or Commissions</p>
             </div>
           </div>
 
           <div className="space-y-2">
             <a
-              href={`https://wa.me/919959427831?text=${encodeURIComponent(`Hi Pranay, I used your budget estimator for a solid ${woodChoice} furniture package (Est: â‚¹${workshopTotal.toLocaleString("en-IN")}). Please share catalog photos and customizations.`)}`}
+              href={`https://wa.me/919959427831?text=${encodeURIComponent(`Hi Pranay, I used your budget estimator for a solid ${woodChoice} furniture package (Est:{workshopTotal.toLocaleString("en-IN")}). Please share catalog photos and customizations.`)}`}
               target="_blank"
               rel="noreferrer"
               className="w-full py-3.5 rounded-xl gold-gradient-bg text-navy-900 font-bold text-xs sm:text-sm hover:brightness-110 shadow-lg shadow-gold/20 flex items-center justify-center gap-2"
             >
-              <span>ðŸ’¬ WhatsApp Master Artisan Pranay (+91 99594 27831)</span>
+              <span>WhatsApp Master Artisan Pranay (+91 99594 27831)</span>
             </a>
 
             <Link
               href="/products"
               className="block w-full py-2.5 rounded-xl border border-slate-700 text-slate-300 hover:text-white text-xs font-semibold text-center transition-colors"
             >
-              Explore Complete Product Catalog â†’
+              Explore Complete Product Catalog
             </Link>
           </div>
         </div>

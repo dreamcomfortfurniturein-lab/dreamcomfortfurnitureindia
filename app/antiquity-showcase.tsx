@@ -109,16 +109,6 @@ export default function AntiquityShowcase() {
               );
             })}
           </div>
-
-          {/* Technical JSON Toggle Button */}
-          <button
-            onClick={() => setShowJsonInspector(!showJsonInspector)}
-            className="px-3.5 py-1.5 rounded-full bg-stone-900/80 hover:bg-stone-800 text-stone-300 border border-stone-700 text-[11px] font-mono transition-colors flex items-center gap-1.5"
-            title="Inspect Technical JSON Output Schema"
-          >
-            <span>{"{ }"}</span>
-            <span>{showJsonInspector ? "Hide JSON" : "Inspect JSON"}</span>
-          </button>
         </div>
 
         {/* Technical JSON Schema Popover / Inspector */}
@@ -133,7 +123,6 @@ export default function AntiquityShowcase() {
                   onClick={() => setShowJsonInspector(false)}
                   className="text-stone-400 hover:text-white font-bold"
                 >
-                  âœ•
                 </button>
               </div>
               <pre className="overflow-x-auto text-[11px] text-emerald-400 p-2 bg-black/60 rounded-xl leading-relaxed">
@@ -149,8 +138,7 @@ export default function AntiquityShowcase() {
             <div
               className={`inline-flex items-center gap-2 px-4 py-1 rounded-full border text-xs font-bold uppercase tracking-wider backdrop-blur-md shadow-md ${currentConfig.themeClasses.badgeBg}`}
             >
-              <span>ðŸ“ {selectedCity} Iconic Landmark</span>
-              <span>â€¢</span>
+              <span>{selectedCity} Iconic Landmark</span>
               <span>{currentConfig.themeName}</span>
             </div>
 
@@ -168,7 +156,6 @@ export default function AntiquityShowcase() {
                 className="px-6 py-3.5 rounded-full bg-[#D4AF37] hover:bg-[#B38F24] text-[#111111] font-bold text-xs sm:text-sm shadow-xl transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
               >
                 <span>Explore {currentConfig.catalogTitle}</span>
-                <span>â†“</span>
               </button>
 
               <a
@@ -177,7 +164,6 @@ export default function AntiquityShowcase() {
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/40 text-white font-semibold text-xs sm:text-sm transition-all flex items-center gap-2"
               >
-                <span>ðŸ’¬</span>
                 <span>Consult Antiquity Curator</span>
               </a>
             </div>
@@ -213,7 +199,6 @@ export default function AntiquityShowcase() {
           <div>
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#D4AF37] mb-2">
               <span>STEP 2: LOCALIZED HERITAGE SHOWCASE</span>
-              <span>â€¢</span>
               <span>{selectedCity} COLLECTION</span>
             </div>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight">
@@ -266,7 +251,7 @@ export default function AntiquityShowcase() {
                     {item.description}
                   </p>
                   <div className="mt-3 text-[11px] text-stone-300 flex items-center gap-1.5">
-                    <span className="text-[#D4AF37]">âœ¦</span>
+                    <span className="text-[#D4AF37]"></span>
                     <span className="line-clamp-1">{item.material}</span>
                   </div>
                 </div>
@@ -278,7 +263,7 @@ export default function AntiquityShowcase() {
                       Heirloom Value
                     </span>
                     <span className="text-lg font-black text-white">
-                      â‚¹{item.price.toLocaleString("en-IN")}
+                     {item.price.toLocaleString("en-IN")}
                     </span>
                   </div>
 
@@ -292,14 +277,13 @@ export default function AntiquityShowcase() {
                       className="p-2 rounded-full bg-stone-900 border border-emerald-600/60 text-emerald-400 hover:bg-emerald-950/40 transition-colors"
                       title="WhatsApp Inquiry"
                     >
-                      ðŸ’¬
                     </a>
                     <button
                       onClick={() => handleAddToCart(item)}
                       disabled={addedItem === item.id}
                       className="px-4 py-2 rounded-full bg-[#D4AF37] hover:bg-[#B38F24] text-[#111111] text-xs font-bold transition-all shadow-md active:scale-95"
                     >
-                      {addedItem === item.id ? "âœ“ Added" : "+ Add"}
+                      {addedItem === item.id ? "œ“ Added" : "+ Add"}
                     </button>
                   </div>
                 </div>
@@ -329,7 +313,7 @@ export default function AntiquityShowcase() {
             }}
             className="shrink-0 px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/30 text-xs font-semibold transition-colors"
           >
-            Explore Next Landmark City â†’
+            Explore Next Landmark City
           </button>
         </div>
       </div>

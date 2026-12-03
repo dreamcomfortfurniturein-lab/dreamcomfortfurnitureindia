@@ -13,7 +13,7 @@ const faqs: FAQItem[] = [
     category: "Custom Orders",
     question: "Do you offer customization for furniture dimensions and fabrics?",
     answer:
-      "Yes, absolutely. Since every piece is handcrafted in our dedicated workshop, we can customize dimensions to your exact architectural floor plan. You can choose from over 45+ luxury upholstery fabricsâ€”including Belgian stain-resistant velvets, breathable natural linens, and pure top-grain leathersâ€”as well as select bespoke wood polish tones (Natural Teak, Royal Walnut, Smoked Teak, or Dark Haveli). Simply share your floor plan or architect's render with our team via WhatsApp.",
+      "Yes, absolutely. Since every piece is handcrafted in our dedicated workshop, we can customize dimensions to your exact architectural floor plan. You can choose from over 45+ luxury upholstery fabrics”including Belgian stain-resistant velvets, breathable natural linens, and pure top-grain leathers”as well as select bespoke wood polish tones (Natural Teak, Royal Walnut, Smoked Teak, or Dark Haveli). Simply share your floor plan or architect's render with our team via WhatsApp.",
   },
   {
     category: "Materials & Quality",
@@ -109,7 +109,6 @@ export default function FAQAccordion() {
                       : "bg-stone-100 text-stone-600"
                   }`}
                 >
-                  â–¼
                 </div>
               </button>
 
@@ -127,7 +126,7 @@ export default function FAQAccordion() {
                       rel="noopener noreferrer"
                       className="text-emerald-700 hover:text-emerald-800 font-semibold flex items-center gap-1"
                     >
-                      <span>ðŸ’¬ Ask Master Artisan</span>
+                      <span>Ask Master Artisan</span>
                     </a>
                   </div>
                 </div>
@@ -153,7 +152,7 @@ export default function FAQAccordion() {
           rel="noopener noreferrer"
           className="shrink-0 px-5 py-2.5 rounded-full bg-[#1A3A2A] text-[#FBFBFA] font-medium text-xs hover:bg-[#111812] transition-colors shadow"
         >
-          WhatsApp Your Blueprint â†’
+          WhatsApp Your Blueprint
         </a>
       </div>
     </section>

@@ -34,17 +34,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <meta name="google-adsense-account" content="ca-pub-7132015137354089" />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7132015137354089"
-          crossOrigin="anonymous"
-        />
-      </head>
+        <meta charset="utf-8" />
+
+              <meta charset="utf-8" />
+        </head>
       <body
         className={`${fraunces.variable} ${inter.variable} font-body bg-[#FBFBFA] text-[#111111] min-h-screen flex flex-col antialiased selection:bg-[#D4AF37] selection:text-white`}
       >
         <CartProvider>
+          {/* Entrance Banner with Udyam badge and business connection message */}
+          <div className="flex items-center justify-between bg-gray-100 p-2 text-sm">
+            <img src="/assets/udyam-badge.png" alt="Udyam Registration" className="h-6" />
+            <span>We connect with other businesses only with DreamComfortFurniture in India.</span>
+          </div>
           {/* 🎄 Festive Christmas Banner */}
           <ChristmasBanner />
 

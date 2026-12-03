@@ -70,7 +70,7 @@ export default function FeaturedMasterpieces() {
           className="self-start md:self-end px-6 py-2.5 rounded-full border border-[#1A3A2A] text-[#1A3A2A] hover:bg-[#1A3A2A] hover:text-[#FBFBFA] font-semibold text-xs sm:text-sm transition-all duration-300 shadow-sm flex items-center gap-2"
         >
           <span>Browse All Masterpieces</span>
-          <span className="text-[#D4AF37]">â†’</span>
+          <span className="text-[#D4AF37]"></span>
         </Link>
       </div>
 
@@ -109,7 +109,7 @@ export default function FeaturedMasterpieces() {
                   {p.description}
                 </p>
                 <div className="mt-3 text-[11px] text-stone-600 flex items-center gap-1.5">
-                  <span className="text-[#D4AF37]">âœ¦</span>
+                  <span className="text-[#D4AF37]"></span>
                   <span className="line-clamp-1">{p.material}</span>
                 </div>
               </div>
@@ -122,12 +122,12 @@ export default function FeaturedMasterpieces() {
                       Workshop Price
                     </span>
                     <span className="text-lg font-black text-[#111111]">
-                      â‚¹{p.price.toLocaleString("en-IN")}
+                      {p.price.toLocaleString("en-IN")}
                     </span>
                   </div>
                   {p.mrp && (
                     <span className="text-xs text-stone-400 line-through">
-                      â‚¹{p.mrp.toLocaleString("en-IN")}
+                      {p.mrp.toLocaleString("en-IN")}
                     </span>
                   )}
                 </div>
@@ -144,7 +144,7 @@ export default function FeaturedMasterpieces() {
                     disabled={addedSlug === p.slug}
                     className="py-2 px-3 text-center rounded-full bg-[#1A3A2A] hover:bg-[#111812] text-white text-xs font-bold transition-all shadow-sm active:scale-95 flex items-center justify-center gap-1"
                   >
-                    {addedSlug === p.slug ? "âœ“ Added" : "+ Add"}
+                    {addedSlug === p.slug ? "“ Added" : "+ Add"}
                   </button>
                 </div>
               </div>

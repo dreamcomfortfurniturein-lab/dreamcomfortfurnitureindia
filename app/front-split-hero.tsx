@@ -33,23 +33,23 @@ const DEFAULT_VERTICAL_VIDEOS = [
 ];
 
 const DEFAULT_LANDSCAPE_POSTER: PosterConfig = {
-  badge: "âœ¦ New Collection 2026",
+  badge: "New Collection 2026",
   tag: "100% Solid Teakwood",
   title: "Bedrooms, reimagined.",
   subtitle:
-    "The Hollow edit just landed â€” handcrafted low-platform teakwood and moisture-resistant wood frames in deep ink and warm walnut.",
-  ctaText: "Shop The Edit â†’",
+    "The Hollow edit just landed handcrafted low-platform teakwood and moisture-resistant wood frames in deep ink and warm walnut.",
+  ctaText: "Shop The Edit",
   ctaLink: "/products?category=Bedroom Sets",
   imageUrl: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
 };
 
 const DEFAULT_VERTICAL_POSTER: PosterConfig = {
-  badge: "âœ¦ Mobile & Reels Exclusive",
+  badge: "Mobile & Reels Exclusive",
   tag: "Artisan Handcrafted",
   title: "Living Luxury, redefined.",
   subtitle:
     "Royal Sheesham 7-seater suite tailored for compact & grand spaces alike with 5-year body & foam guarantee.",
-  ctaText: "Explore Living Sets â†’",
+  ctaText: "Explore Living Sets",
   ctaLink: "/products?category=Living Room",
   imageUrl: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
 };
@@ -144,8 +144,7 @@ export default function FrontSplitHero({
             href="/upload"
             className="text-gold hover:underline flex items-center gap-1 text-[11px] sm:text-xs"
           >
-            <span>ðŸ“± Add from Phone</span>
-            <span>â†—</span>
+            <span>Add from Phone</span>
           </Link>
         </div>
       </div>
@@ -186,7 +185,6 @@ export default function FrontSplitHero({
           {/* Top Row: Orientation & Call Tag */}
           <div className="relative z-20 flex items-start justify-between gap-3">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sand-50/90 text-navy-900 text-xs font-bold shadow-md tracking-wide">
-              <span>âœ¦</span>
               <span>{isVertical ? "Vertical Reels Edit" : "Festive & Showroom Edit"}</span>
             </span>
 
@@ -220,7 +218,6 @@ export default function FrontSplitHero({
                 aria-label="Previous video"
                 className="pointer-events-auto w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-all opacity-0 group-hover:opacity-100"
               >
-                â€¹
               </button>
               <button
                 type="button"
@@ -228,7 +225,6 @@ export default function FrontSplitHero({
                 aria-label="Next video"
                 className="pointer-events-auto w-9 h-9 rounded-full bg-black/50 hover:bg-black/80 text-white flex items-center justify-center transition-all opacity-0 group-hover:opacity-100"
               >
-                â€º
               </button>
             </div>
           )}
@@ -249,7 +245,7 @@ export default function FrontSplitHero({
             </div>
 
             <p className="text-xs sm:text-sm text-sand-200/90 max-w-md font-normal leading-relaxed drop-shadow">
-              Festive-ready furniture, finished by hand in Vizag â€” delivered in Visakhapatnam.
+              Festive-ready furniture, finished by hand in Vizag delivered in Visakhapatnam.
             </p>
 
             <div className="pt-2 flex items-center justify-between">
@@ -258,7 +254,6 @@ export default function FrontSplitHero({
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-sand-50 hover:bg-gold text-navy-900 font-bold text-xs sm:text-sm shadow-xl transition-all duration-300 transform hover:scale-[1.03]"
               >
                 <span>Shop the edit</span>
-                <span>â†’</span>
               </Link>
 
               {/* Indicator Dots */}
@@ -324,8 +319,7 @@ export default function FrontSplitHero({
           {/* Top Badge Row */}
           <div className="relative z-10 flex items-center justify-between">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-sand-50 text-xs font-semibold tracking-wide">
-              <span>âœ¦</span>
-              <span>{currentPoster.badge || "âœ¦ New Collection 2026"}</span>
+              <span>{currentPoster.badge || "New Collection 2026"}</span>
             </span>
 
             <span className="text-[11px] font-mono uppercase tracking-wider text-amber-300/80">
@@ -354,7 +348,7 @@ export default function FrontSplitHero({
               href={currentPoster.ctaLink || "/products"}
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-sand-50 hover:bg-gold text-navy-900 font-bold text-xs sm:text-sm shadow-xl transition-all duration-300 transform hover:scale-[1.03]"
             >
-              <span>{currentPoster.ctaText || "Shop The Edit â†’"}</span>
+              <span>{currentPoster.ctaText || "Shop The Edit"}</span>
             </Link>
           </div>
         </div>
@@ -381,8 +375,6 @@ export default function FrontSplitHero({
         </div>
 
         <div className="bg-sand-50 text-navy-900 p-4 sm:p-5 rounded-2xl shadow-md border border-sand-200 flex flex-col justify-center transition-transform hover:-translate-y-0.5 duration-200">
-          <div className="w-8 h-8 rounded-lg bg-orange-500/15 flex items-center justify-center text-orange-700 text-base mb-2">
-            ðŸªµ
           </div>
           <h4 className="font-bold text-xs sm:text-sm text-navy-900">Solid Timber</h4>
           <p className="text-[11px] text-slate-600 mt-0.5">No flat-pack shortcuts or low-grade ply</p>
