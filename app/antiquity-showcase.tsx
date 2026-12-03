@@ -172,7 +172,7 @@ export default function AntiquityShowcase() {
               </button>
 
               <a
-                href={`https://wa.me/919959427831?text=Hi%20Pranay,%20I%20am%20exploring%20the%20${selectedCity}%20heritage%20antiquity%20collection.`}
+                href={`https://wa.me/919347965863?text=Hi%20Pranay,%20I%20am%20exploring%20the%20${selectedCity}%20heritage%20antiquity%20collection.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/40 text-white font-semibold text-xs sm:text-sm transition-all flex items-center gap-2"
@@ -284,7 +284,7 @@ export default function AntiquityShowcase() {
 
                   <div className="flex items-center gap-2">
                     <a
-                      href={`https://wa.me/919959427831?text=Hi%20Pranay,%20I%20am%20inquiring%20about%20the%20${encodeURIComponent(
+                      href={`https://wa.me/919347965863?text=Hi%20Pranay,%20I%20am%20inquiring%20about%20the%20${encodeURIComponent(
                         item.name
                       )}%20from%20the%20${encodeURIComponent(selectedCity)}%20Antiquity%20Collection.`}
                       target="_blank"

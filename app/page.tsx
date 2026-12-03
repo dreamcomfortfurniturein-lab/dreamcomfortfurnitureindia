@@ -11,6 +11,46 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="bg-[#FBFBFA] text-[#111111] overflow-hidden">
+      {/* TOP VISAKHAPATNAM PHYSICAL SHOWROOM NOTICE */}
+      <div className="bg-gradient-to-r from-[#1A3A2A] via-[#11271C] to-[#1A3A2A] border-b border-[#D4AF37]/40 px-4 sm:px-6 lg:px-8 py-3">
+        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-2.5 text-center lg:text-left">
+          <div className="flex items-center justify-center lg:justify-start gap-2.5 text-xs sm:text-sm text-[#FDFAF3]">
+            <span className="shrink-0 text-base">📍</span>
+            <p className="leading-snug">
+              Visit our partner showroom in Visakhapatnam at{" "}
+              <strong className="text-[#D4AF37]">
+                Sky Limits Furniture (Railway New Colony, Visakhapatnam)
+              </strong>{" "}
+              to inspect furniture in person — Call/WhatsApp{" "}
+              <strong className="text-[#D4AF37]">Pranay</strong> at{" "}
+              <a
+                href="tel:+919347965863"
+                className="underline decoration-[#D4AF37]/60 hover:text-[#D4AF37] font-bold"
+              >
+                9347965863
+              </a>
+              .
+            </p>
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            <a
+              href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20would%20like%20to%20visit%20Sky%20Limits%20Furniture%20(Railway%20New%20Colony,%20Visakhapatnam)%20to%20inspect%20furniture."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3.5 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold transition-colors whitespace-nowrap"
+            >
+              💬 WhatsApp Pranay
+            </a>
+            <Link
+              href="/stores"
+              className="px-3.5 py-1.5 rounded-full bg-[#D4AF37] hover:bg-[#B38F24] text-[#111111] text-[11px] font-bold transition-colors whitespace-nowrap"
+            >
+              Showroom Details →
+            </Link>
+          </div>
+        </div>
+      </div>
+
       {/* 1. ANTIQUITY BOT: DYNAMIC LANDMARK HERO & REGIONAL ANTIQUITY SHOWCASE */}
       <AntiquityShowcase />
 
@@ -38,7 +78,7 @@ export default function Home() {
             className="inline-block px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest border"
             style={{ background: "rgba(212,175,55,0.15)", borderColor: "rgba(212,175,55,0.4)", color: "#D4AF37" }}
           >
-            Festive Season 2024
+            Festive Season 2026
           </span>
           <h2 className="font-display text-3xl sm:text-5xl font-black leading-tight" style={{ color: "#FDFAF3" }}>
             🎁 Christmas Offers Coming Soon!
@@ -59,7 +99,7 @@ export default function Home() {
               Visit Our Showrooms →
             </Link>
             <a
-              href="https://wa.me/919959427831?text=Hi,%20I%20want%20to%20know%20about%20your%20Christmas%20furniture%20offers."
+              href="https://wa.me/919347965863?text=Hi,%20I%20want%20to%20know%20about%20your%20Christmas%20furniture%20offers."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto px-8 py-3.5 rounded-full font-bold text-sm transition-all flex items-center justify-center gap-2"
@@ -118,8 +158,11 @@ export default function Home() {
           </h2>
 
           <p className="text-stone-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Touch and feel our hand-carved solid CP Teak and Sheesham timber at our two Visakhapatnam showrooms —
-            Sky Limits Furniture, serving the city since 2013.
+            Dream Comfort Furniture India is your online handcrafted catalog — visit our partner showroom in
+            Visakhapatnam at <strong className="text-[#D4AF37]">Sky Limits Furniture (Railway New Colony, Visakhapatnam)</strong>{" "}
+            to inspect solid CP Teak and Sheesham furniture in person and place local orders, or Call/WhatsApp{" "}
+            <strong className="text-[#D4AF37]">Pranay</strong> at{" "}
+            <strong className="text-white">9347965863</strong>.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
@@ -130,13 +173,13 @@ export default function Home() {
               Explore Full Furniture Catalog →
             </Link>
             <a
-              href="https://wa.me/919959427831?text=Hi,%20I%20would%20like%20to%20visit%20your%20Visakhapatnam%20showroom."
+              href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20would%20like%20to%20visit%20Sky%20Limits%20Furniture%20(Railway%20New%20Colony,%20Visakhapatnam)."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-all shadow-lg flex items-center justify-center gap-2"
             >
               <span>💬</span>
-              <span>WhatsApp Showroom (+91 99594 27831)</span>
+              <span>WhatsApp Pranay (+91 93479 65863)</span>
             </a>
             <Link
               href="/stores"

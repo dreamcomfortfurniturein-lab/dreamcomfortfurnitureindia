@@ -114,7 +114,7 @@ export default function HeroHotspotBanner() {
             <span className="text-[#D4AF37]">→</span>
           </Link>
           <a
-            href="https://wa.me/919959427831?text=Hello%20Dream%20Comfort,%20I%20would%20like%20to%20consult%20for%20custom%20furniture."
+            href="https://wa.me/919347965863?text=Hello%20Dream%20Comfort,%20I%20would%20like%20to%20consult%20for%20custom%20furniture."
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3.5 rounded-full bg-white border border-[#D4AF37] text-[#111111] font-medium text-sm hover:bg-[#FBFBFA] transition-all shadow-sm hover:shadow-md flex items-center gap-2"

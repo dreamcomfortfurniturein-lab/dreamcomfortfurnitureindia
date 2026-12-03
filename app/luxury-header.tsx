@@ -32,22 +32,30 @@ export default function LuxuryHeader() {
       {/* Top Announcement Strip in Deep Forest Green */}
       <div className="bg-[#1A3A2A] text-stone-200 border-b border-[#D4AF37]/30 text-[11px] sm:text-xs py-2 px-4 sm:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 sm:gap-4">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] animate-ping shrink-0" />
-            <span className="truncate">
-              Direct From Workshop: 100% Solid CP Teak & Sheesham • 5-Yr Body & Foam Guarantee • Delivery in Visakhapatnam
+            <span className="leading-snug">
+              Visit our partner showroom in Visakhapatnam at{" "}
+              <strong className="text-[#D4AF37]">
+                Sky Limits Furniture (Railway New Colony, Visakhapatnam)
+              </strong>{" "}
+              to inspect furniture in person — Call/WhatsApp Pranay at{" "}
+              <a href="tel:+919347965863" className="underline text-[#D4AF37] font-bold">
+                9347965863
+              </a>
+              .
             </span>
           </div>
 
           <div className="flex items-center gap-4 text-[11px] shrink-0 font-medium">
             <span className="hidden md:inline text-stone-400">Currency: ₹ INR</span>
             <a
-              href="https://wa.me/919959427831"
+              href="https://wa.me/919347965863"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#D4AF37] hover:text-[#F7E7A9] font-semibold transition-colors flex items-center gap-1"
             >
-              <span>💬 Showroom Desk: +91 99594 27831</span>
+              <span>💬 Showroom Desk (Pranay): +91 93479 65863</span>
             </a>
           </div>
         </div>
@@ -160,12 +168,12 @@ export default function LuxuryHeader() {
             </div>
 
             <div className="pt-2 flex items-center justify-between text-xs text-stone-600">
-              <span>Visit Visakhapatnam Showroom</span>
+              <span>Partner Showroom: Sky Limits Furniture, Vizag</span>
               <a
-                href="https://wa.me/919959427831"
+                href="https://wa.me/919347965863"
                 className="text-emerald-700 font-bold"
               >
-                +91 99594 27831
+                +91 93479 65863
               </a>
             </div>
           </div>

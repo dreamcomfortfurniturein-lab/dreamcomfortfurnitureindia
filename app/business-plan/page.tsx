@@ -31,7 +31,7 @@ export default function CustomFurnitureServicesPage() {
 📐 Project Type: ${formData.projectType}
 ${formData.notes ? `📝 Details: ${formData.notes}` : ""}`;
 
-    window.open(`https://wa.me/919959427831?text=${encodeURIComponent(waMsg)}`, "_blank");
+    window.open(`https://wa.me/919347965863?text=${encodeURIComponent(waMsg)}`, "_blank");
   }
 
   const customServices = [
@@ -170,7 +170,7 @@ ${formData.notes ? `📝 Details: ${formData.notes}` : ""}`;
               Request a Custom Woodwork Quotation
             </h2>
             <p className="text-xs text-slate-400">
-              Direct connection with Founder & Master Craftsman Pranay (+91 99594 27831).
+              Direct connection with Founder & Master Craftsman Pranay (+91 93479 65863).
             </p>
           </div>
 
@@ -183,7 +183,7 @@ ${formData.notes ? `📝 Details: ${formData.notes}` : ""}`;
                 Request Dispatched Successfully!
               </h3>
               <p className="text-xs text-slate-300">
-                We have received your specifications and opened WhatsApp (+91 99594 27831) to assist you with sketches, timber samples, and estimates.
+                We have received your specifications and opened WhatsApp (+91 93479 65863) to assist you with sketches, timber samples, and estimates.
               </p>
               <div className="pt-2">
                 <Link

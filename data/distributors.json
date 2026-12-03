@@ -4,23 +4,23 @@
     "name": "Sky Limits",
     "email": "skylimits306@gmail.com",
     "phone": "+91 93479 65863",
-    "rank": "Gold Leader",
+    "rank": "Showroom Partner",
     "status": "Active",
     "bv": 150000,
     "pv": 150,
     "joinedDate": "13 Oct 2026",
-    "permissions": ["Full Network Access", "Direct Selling Leader", "Weekly Payouts"]
+    "permissions": ["Showroom Showcase Access", "Custom Order Desk", "Trade Catalog Access"]
   },
   {
     "id": "DC109283",
     "name": "Pranay",
     "email": "pranay@dreamcomfortfurnitureindia.com",
-    "phone": "+91 99594 27831",
-    "rank": "Crown Ambassador",
+    "phone": "+91 93479 65863",
+    "rank": "Master Artisan & Founder",
     "status": "Active",
     "bv": 420000,
     "pv": 420,
     "joinedDate": "12 Oct 2025",
-    "permissions": ["Full Network Access", "Direct Selling Leader"]
+    "permissions": ["Showroom Showcase Access", "Custom Order Desk"]
   }
 ]

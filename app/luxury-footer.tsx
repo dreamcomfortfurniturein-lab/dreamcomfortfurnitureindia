@@ -61,7 +61,7 @@ export default function LuxuryFooter() {
               </span>
               <div className="flex items-center gap-3 text-sm">
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/dreamcomfortfurniture.in/?hl=en"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-8 h-8 rounded-full bg-stone-800 hover:bg-[#1A3A2A] hover:text-[#D4AF37] flex items-center justify-center transition-colors"
@@ -70,7 +70,7 @@ export default function LuxuryFooter() {
                   📸
                 </a>
                 <a
-                  href="https://youtube.com"
+                  href="https://www.youtube.com/@dreamcomfortfurnitureIndia"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-8 h-8 rounded-full bg-stone-800 hover:bg-[#1A3A2A] hover:text-[#D4AF37] flex items-center justify-center transition-colors"
@@ -79,7 +79,7 @@ export default function LuxuryFooter() {
                   ▶
                 </a>
                 <a
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/profile.php?id=61580597526882"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-8 h-8 rounded-full bg-stone-800 hover:bg-[#1A3A2A] hover:text-[#D4AF37] flex items-center justify-center transition-colors"
@@ -88,7 +88,7 @@ export default function LuxuryFooter() {
                   f
                 </a>
                 <a
-                  href="https://wa.me/919959427831"
+                  href="https://wa.me/919347965863"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-8 h-8 rounded-full bg-[#1A3A2A] text-emerald-400 hover:text-emerald-300 flex items-center justify-center transition-colors font-bold"
@@ -190,7 +190,7 @@ export default function LuxuryFooter() {
                   🏡 Sky Limits Furniture (Est. 2013)
                 </p>
                 <p className="text-[11px] text-stone-400">
-                  Family legacy brand — trusted by Visakhapatnam for over a decade.
+                  Visit our partner showroom in Visakhapatnam at Sky Limits Furniture (Railway New Colony, Visakhapatnam) to inspect furniture in person — Call/WhatsApp Pranay at 9347965863.
                 </p>
               </div>
 
@@ -215,21 +215,21 @@ export default function LuxuryFooter() {
               <p className="flex items-center gap-2">
                 <span className="text-emerald-400">💬</span>
                 <a
-                  href="https://wa.me/919959427831"
+                  href="https://wa.me/919347965863"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-emerald-400 text-stone-300 font-semibold transition-colors"
                 >
-                  WhatsApp: +91 99594 27831 / 93479 65863
+                  Call/WhatsApp Pranay: +91 93479 65863
                 </a>
               </p>
               <p className="flex items-center gap-2">
                 <span className="text-[#D4AF37]">✉️</span>
                 <a
-                  href="mailto:dreamcomfortfurnitureindia@gmail.com"
+                  href="mailto:dreamcomfortfurniture.in@gmail.com"
                   className="hover:text-[#D4AF37] transition-colors"
                 >
-                  dreamcomfortfurnitureindia@gmail.com
+                  dreamcomfortfurniture.in@gmail.com
                 </a>
               </p>
             </div>

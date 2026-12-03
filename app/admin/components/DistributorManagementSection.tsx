@@ -22,22 +22,20 @@ interface DistributorManagementSectionProps {
 }
 
 const AVAILABLE_PERMISSIONS = [
-  "Full Network Access",
-  "Direct Selling Leader",
-  "Team Downline View",
-  "Weekly Payouts",
-  "Retail Margins",
   "Showroom Showcase Access",
-  "Bonus Commission Claims",
+  "Custom Order Desk",
+  "Trade Catalog Access",
+  "Interior Project Quotes",
+  "Client Consultation Desk",
+  "Catalog Price Access",
 ];
 
 const AVAILABLE_RANKS = [
-  "Crown Ambassador",
-  "Diamond Leader",
-  "Gold Leader",
-  "Silver Exec",
-  "Bronze Advisor",
-  "Associate",
+  "Master Artisan & Founder",
+  "Showroom Partner",
+  "Interior Designer Partner",
+  "Architect Partner",
+  "Trade Partner",
 ];
 
 export default function DistributorManagementSection({
@@ -63,11 +61,11 @@ export default function DistributorManagementSection({
     name: "",
     email: "",
     phone: "",
-    rank: "Associate",
+    rank: "Trade Partner",
     status: "Pending",
     bv: 0,
     pv: 0,
-    permissions: ["Retail Margins"],
+    permissions: ["Trade Catalog Access"],
   });
 
   // Filtered list
@@ -91,9 +89,9 @@ export default function DistributorManagementSection({
     const targetDist = distributors.find((d) => d.id === id || (d.email && d.email.toLowerCase() === id.toLowerCase()));
     const updated = distributors.map((d) => {
       if (d.id === id || (d.email && d.email.toLowerCase() === id.toLowerCase())) {
-        const perms = d.permissions.includes("Full Network Access")
+        const perms = d.permissions.includes("Showroom Showcase Access")
           ? d.permissions
-          : [...d.permissions.filter((p) => !p.includes("Pending")), "Full Network Access", "Direct Selling Leader", "Weekly Payouts"];
+          : [...d.permissions.filter((p) => !p.includes("Pending")), "Showroom Showcase Access", "Custom Order Desk", "Trade Catalog Access"];
         return { ...d, status: "Active" as const, permissions: perms };
       }
       return d;
@@ -228,7 +226,7 @@ export default function DistributorManagementSection({
     const newId = `DC${Math.floor(100000 + Math.random() * 900000)}`;
     const newDist: Distributor = {
       id: newId,
-      name: createForm.name || "New Distributor",
+      name: createForm.name || "New Trade Partner",
       email: createForm.email || "",
       phone: createForm.phone || "+91 99999 00000",
       rank: createForm.rank || "Associate",
@@ -267,14 +265,14 @@ export default function DistributorManagementSection({
             <div className="flex items-center gap-2">
               <span className="text-xl">💼</span>
               <h2 className="text-xl sm:text-2xl font-bold font-display text-sand-50">
-                Distributor Network Management
+                Showroom &amp; Trade Partner Inquiries
               </h2>
               <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-gold/20 text-gold border border-gold/40">
-                Tier 2 Portal Control
+                Trade &amp; Interior Desk
               </span>
             </div>
             <p className="text-xs sm:text-sm text-sand-300/80 mt-1">
-              Master Admin authority over registered direct-selling distributors, operational status, genealogy rights, and role permissions.
+              Manage physical showroom partners, architects, and interior designers for custom solid wood orders.
             </p>
           </div>
 
@@ -283,7 +281,7 @@ export default function DistributorManagementSection({
               onClick={() => setIsCreateModalOpen(true)}
               className="gold-gradient-bg text-navy-900 font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm hover:brightness-110 shadow-lg shadow-gold/20 flex items-center gap-2 transition-all"
             >
-              <span>+ Register Distributor</span>
+              <span>+ Add Trade Partner</span>
             </button>
           </div>
         </div>
@@ -292,17 +290,17 @@ export default function DistributorManagementSection({
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mt-6">
           <div className="p-3.5 rounded-xl bg-navy-800/80 border border-gold/15">
             <span className="text-[11px] text-sand-300/70 uppercase tracking-wider block font-medium">
-              Total Registered
+              Total Partners
             </span>
             <div className="text-2xl sm:text-3xl font-extrabold text-white font-mono mt-1">
               {distributors.length}
             </div>
-            <span className="text-[10px] text-gold mt-1 block">Full Distributor Registry</span>
+            <span className="text-[10px] text-gold mt-1 block">Showroom &amp; Trade Directory</span>
           </div>
 
           <div className="p-3.5 rounded-xl bg-navy-800/80 border border-emerald-500/20">
             <span className="text-[11px] text-emerald-400/80 uppercase tracking-wider block font-medium">
-              Active Leaders
+              Active Partners
             </span>
             <div className="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-mono mt-1">
               {activeCount}
@@ -388,8 +386,8 @@ export default function DistributorManagementSection({
           <table className="w-full text-left text-xs sm:text-sm text-sand-200">
             <thead className="bg-navy-950 text-[11px] uppercase tracking-wider text-sand-300/70 border-b border-gold/20">
               <tr>
-                <th className="py-3.5 px-4 font-semibold">Distributor Info</th>
-                <th className="py-3.5 px-4 font-semibold">Rank & Volume</th>
+                <th className="py-3.5 px-4 font-semibold">Partner Info</th>
+                <th className="py-3.5 px-4 font-semibold">Partner Role</th>
                 <th className="py-3.5 px-4 font-semibold">Status</th>
                 <th className="py-3.5 px-4 font-semibold">Permissions</th>
                 <th className="py-3.5 px-4 font-semibold text-right">Admin Actions</th>
@@ -399,7 +397,7 @@ export default function DistributorManagementSection({
               {filteredDistributors.length === 0 ? (
                 <tr>
                   <td colSpan={5} className="py-12 text-center text-sand-300/60">
-                    <p className="text-sm">No distributors found matching filter criteria.</p>
+                    <p className="text-sm">No trade partners found matching filter criteria.</p>
                   </td>
                 </tr>
               ) : (
@@ -424,13 +422,10 @@ export default function DistributorManagementSection({
                       </div>
                     </td>
 
-                    {/* 2. Rank & Volume */}
+                    {/* 2. Partner Role */}
                     <td className="py-4 px-4">
                       <div className="font-semibold text-gold-accent">{dist.rank}</div>
-                      <div className="text-xs text-sand-300/80 font-mono mt-0.5">
-                        {dist.bv.toLocaleString()} BV • {dist.pv} PV
-                      </div>
-                      <div className="text-[11px] text-sand-300/50">Joined {dist.joinedDate}</div>
+                      <div className="text-[11px] text-sand-300/50 mt-0.5">Added {dist.joinedDate}</div>
                     </td>
 
                     {/* 3. Status */}
@@ -488,7 +483,7 @@ export default function DistributorManagementSection({
                           <button
                             onClick={() => handleApprove(dist.id)}
                             className="px-2.5 py-1 rounded-lg bg-emerald-600/80 hover:bg-emerald-600 text-white font-medium text-xs transition-colors"
-                            title="Approve Distributor"
+                            title="Approve Partner"
                           >
                             Approve
                           </button>
@@ -549,7 +544,7 @@ export default function DistributorManagementSection({
           <div className="bg-navy-900 border border-gold/30 rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
             <div className="flex items-center justify-between border-b border-gold/20 pb-3">
               <div>
-                <h3 className="font-display font-bold text-lg text-sand-50">Distributor Dossier</h3>
+                <h3 className="font-display font-bold text-lg text-sand-50">Partner Details</h3>
                 <span className="text-xs text-gold font-mono">{selectedDistributor.id}</span>
               </div>
               <button
@@ -567,7 +562,7 @@ export default function DistributorManagementSection({
                   <strong className="text-sand-100">{selectedDistributor.name}</strong>
                 </div>
                 <div>
-                  <span className="text-[11px] text-sand-300/70 block">Rank</span>
+                  <span className="text-[11px] text-sand-300/70 block">Partner Role</span>
                   <strong className="text-gold">{selectedDistributor.rank}</strong>
                 </div>
                 <div>
@@ -579,13 +574,13 @@ export default function DistributorManagementSection({
                   <span className="text-sand-200 font-mono text-xs">{selectedDistributor.phone}</span>
                 </div>
                 <div>
-                  <span className="text-[11px] text-sand-300/70 block">Joined Date</span>
+                  <span className="text-[11px] text-sand-300/70 block">Added Date</span>
                   <span className="text-sand-200">{selectedDistributor.joinedDate}</span>
                 </div>
                 <div>
-                  <span className="text-[11px] text-sand-300/70 block">Volume Standing</span>
+                  <span className="text-[11px] text-sand-300/70 block">Account Status</span>
                   <span className="text-emerald-400 font-mono">
-                    {selectedDistributor.bv.toLocaleString()} BV ({selectedDistributor.pv} PV)
+                    {selectedDistributor.status}
                   </span>
                 </div>
               </div>
@@ -631,7 +626,7 @@ export default function DistributorManagementSection({
             <div className="flex items-center justify-between border-b border-gold/20 pb-3">
               <div>
                 <h3 className="font-display font-bold text-lg text-sand-50">
-                  Modify Distributor Profile
+                  Modify Partner Profile
                 </h3>
                 <span className="text-xs text-gold font-mono">{editForm.id}</span>
               </div>
@@ -680,7 +675,7 @@ export default function DistributorManagementSection({
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-sand-300/80 text-xs mb-1 font-medium">Rank Tier</label>
+                  <label className="block text-sand-300/80 text-xs mb-1 font-medium">Partner Role</label>
                   <select
                     value={editForm.rank}
                     onChange={(e) => setEditForm({ ...editForm, rank: e.target.value })}
@@ -709,27 +704,6 @@ export default function DistributorManagementSection({
                     <option value="Pending">Pending</option>
                     <option value="Suspended">Suspended</option>
                   </select>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-3">
-                <div>
-                  <label className="block text-sand-300/80 text-xs mb-1 font-medium">BV (Volume)</label>
-                  <input
-                    type="number"
-                    value={editForm.bv}
-                    onChange={(e) => setEditForm({ ...editForm, bv: Number(e.target.value) })}
-                    className="w-full bg-navy-950 border border-gold/30 rounded-xl px-3 py-2 text-sand-100 text-xs focus:outline-none focus:border-gold font-mono"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sand-300/80 text-xs mb-1 font-medium">PV (Personal)</label>
-                  <input
-                    type="number"
-                    value={editForm.pv}
-                    onChange={(e) => setEditForm({ ...editForm, pv: Number(e.target.value) })}
-                    className="w-full bg-navy-950 border border-gold/30 rounded-xl px-3 py-2 text-sand-100 text-xs focus:outline-none focus:border-gold font-mono"
-                  />
                 </div>
               </div>
             </div>
@@ -775,7 +749,7 @@ export default function DistributorManagementSection({
             </div>
 
             <p className="text-xs text-sand-300/70">
-              Admin authority grant: Toggle specific operational capabilities permitted for this distributor account.
+              Admin authority grant: Toggle specific operational capabilities permitted for this trade partner account.
             </p>
 
             <div className="space-y-2 max-h-60 overflow-y-auto pr-1">
@@ -831,7 +805,7 @@ export default function DistributorManagementSection({
             <div className="w-12 h-12 rounded-full bg-rose-500/20 text-rose-400 mx-auto flex items-center justify-center text-xl">
               ⚠️
             </div>
-            <h4 className="font-display font-bold text-lg text-sand-50">Delete Distributor Record?</h4>
+            <h4 className="font-display font-bold text-lg text-sand-50">Delete Partner Record?</h4>
             <p className="text-xs text-sand-300/80">
               Are you sure you want to remove <strong className="text-sand-100">{selectedDistributor.name}</strong> (
               <span className="font-mono text-gold">{selectedDistributor.id}</span>)? This action is permanent.
@@ -866,9 +840,9 @@ export default function DistributorManagementSection({
             <div className="flex items-center justify-between border-b border-gold/20 pb-3">
               <div>
                 <h3 className="font-display font-bold text-lg text-sand-50">
-                  Register New Distributor
+                  Add Trade Partner
                 </h3>
-                <span className="text-xs text-sand-300/70">Onboard directly into Tier 2 Portal</span>
+                <span className="text-xs text-sand-300/70">Add showroom, architect, or interior partner</span>
               </div>
               <button
                 type="button"
@@ -918,7 +892,7 @@ export default function DistributorManagementSection({
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-sand-300/80 text-xs mb-1 font-medium">Rank Tier</label>
+                  <label className="block text-sand-300/80 text-xs mb-1 font-medium">Partner Role</label>
                   <select
                     value={createForm.rank}
                     onChange={(e) => setCreateForm({ ...createForm, rank: e.target.value })}

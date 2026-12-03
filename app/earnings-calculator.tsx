@@ -163,18 +163,18 @@ export default function FurnitureBudgetEstimator() {
             <div className="space-y-1.5 text-[11px] text-slate-400 pt-2 border-t border-slate-800">
               <p>✓ 5-Year Body & Foam Guarantee included</p>
               <p>✓ Delivery & Carpenter Assembly in Visakhapatnam</p>
-              <p>✓ Zero Middleman Distributor Margins or Commissions</p>
+              <p>✓ Direct Workshop Pricing Without Middlemen</p>
             </div>
           </div>
 
           <div className="space-y-2">
             <a
-              href={`https://wa.me/919959427831?text=${encodeURIComponent(`Hi Pranay, I used your budget estimator for a solid ${woodChoice} furniture package (Est: ₹${workshopTotal.toLocaleString("en-IN")}). Please share catalog photos and customizations.`)}`}
+              href={`https://wa.me/919347965863?text=${encodeURIComponent(`Hi Pranay, I used your budget estimator for a solid ${woodChoice} furniture package (Est: ₹${workshopTotal.toLocaleString("en-IN")}). Please share catalog photos and customizations.`)}`}
               target="_blank"
               rel="noreferrer"
               className="w-full py-3.5 rounded-xl gold-gradient-bg text-navy-900 font-bold text-xs sm:text-sm hover:brightness-110 shadow-lg shadow-gold/20 flex items-center justify-center gap-2"
             >
-              <span>💬 WhatsApp Master Artisan Pranay (+91 99594 27831)</span>
+              <span>💬 WhatsApp Master Artisan Pranay (+91 93479 65863)</span>
             </a>
 
             <Link

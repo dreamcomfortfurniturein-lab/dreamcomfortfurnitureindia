@@ -192,11 +192,11 @@ export default function FrontSplitHero({
 
             <div className="flex items-center gap-2">
               <a
-                href="tel:+919959427831"
+                href="tel:+919347965863"
                 className="hidden sm:flex items-center gap-2 bg-black/60 hover:bg-black/80 backdrop-blur-md border border-white/20 text-white text-[11px] font-mono px-3 py-1.5 rounded-full transition-all"
               >
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>Call: 99594 27831</span>
+                <span>Call: 93479 65863</span>
               </a>
 
               <button

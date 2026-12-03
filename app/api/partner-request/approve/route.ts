@@ -54,7 +54,7 @@ export async function GET(req: NextRequest) {
       );
       if (idx >= 0) {
         list[idx].status = "Active";
-        list[idx].permissions = ["Full Network Access", "Direct Selling Leader", "Weekly Payouts"];
+        list[idx].permissions = ["Showroom Showcase Access", "Custom Order Desk", "Trade Catalog Access"];
         fs.writeFileSync(DISTRIBUTORS_FILE, JSON.stringify(list, null, 2), "utf-8");
       }
     }
@@ -85,8 +85,8 @@ export async function GET(req: NextRequest) {
           <div class="badge">✓ Partner Approved</div>
           <h1>Partner Request Verified</h1>
           <p>Partner <strong>${identifier}</strong> has been marked as <strong>Approved & Active</strong>.</p>
-          <div class="code-box">STATUS: ACTIVE DISTRIBUTOR</div>
-          <p>The partner portal is now unlocked for <strong>${identifier}</strong>. They can log in via Google to access the full distributor dashboard and MLM network.</p>
+          <div class="code-box">STATUS: ACTIVE TRADE PARTNER</div>
+          <p>The trade partner portal is now unlocked for <strong>${identifier}</strong>. They can log in via Google to access showroom inquiries and custom orders.</p>
           <a class="btn" href="/dashboard">Open Partner Portal →</a>
         </div>
       </body>

@@ -33,7 +33,7 @@ export default function RegisterPage() {
 ⏰ Timeline: ${formData.timeline}
 ${formData.notes ? `📝 Notes: ${formData.notes}` : ""}`;
 
-    window.open(`https://wa.me/919959427831?text=${encodeURIComponent(waMsg)}`, "_blank");
+    window.open(`https://wa.me/919347965863?text=${encodeURIComponent(waMsg)}`, "_blank");
   }
 
   if (submitted) {
@@ -76,7 +76,7 @@ ${formData.notes ? `📝 Notes: ${formData.notes}` : ""}`;
               Explore Furniture Catalog →
             </Link>
             <a
-              href="https://wa.me/919959427831"
+              href="https://wa.me/919347965863"
               target="_blank"
               rel="noreferrer"
               className="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow flex items-center justify-center gap-1.5"
@@ -205,7 +205,7 @@ ${formData.notes ? `📝 Notes: ${formData.notes}` : ""}`;
           <div className="p-3.5 rounded-xl bg-navy-950/80 border border-gold/20 text-xs text-slate-300 space-y-1">
             <span className="text-gold font-semibold block">🎁 Complimentary Perks Included:</span>
             <p className="text-[11px] text-slate-400">
-              ✓ Free 25% Welcome Discount Code (WELCOME25) • Free Sample Wood Swatch Kit • Direct Workshop Pricing Without Middlemen.
+              ✓ Free 25% Welcome Discount Code (WELCOME25) • Free Sample Wood Swatches • Direct Workshop Pricing Without Middlemen.
             </p>
           </div>
 

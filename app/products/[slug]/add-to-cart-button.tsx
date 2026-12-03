@@ -35,10 +35,10 @@ export default function AddToCartButton({ product }: { product: Product }) {
     setTimeout(() => setAdded(false), 2000);
   }
 
-  function handleShareRef() {
-    const origin = typeof window !== "undefined" ? window.location.origin : "https://dreamcomfortfurnitureindia.com";
-    const refUrl = `${origin}/products/${product.slug}?ref=DC109283`;
-    navigator.clipboard.writeText(refUrl);
+  function handleShareProduct() {
+    const origin = typeof window !== "undefined" ? window.location.origin : "https://dreamcomfortfurniture.in";
+    const productUrl = `${origin}/products/${product.slug}`;
+    navigator.clipboard.writeText(productUrl);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   }
@@ -75,14 +75,14 @@ export default function AddToCartButton({ product }: { product: Product }) {
       </div>
 
       <button
-        onClick={handleShareRef}
+        onClick={handleShareProduct}
         className={`w-full py-2.5 rounded-xl border text-xs font-semibold transition-all flex items-center justify-center gap-2 ${
           copied
             ? "border-emerald-500 text-emerald-400 bg-emerald-950/40"
             : "border-slate-700 text-slate-300 hover:border-gold hover:text-gold"
         }`}
       >
-        <span>{copied ? "✓ Referral Link Copied to Clipboard!" : "🔗 Share with Clients & Earn Sponsor Commission"}</span>
+        <span>{copied ? "✓ Product Link Copied to Clipboard!" : "🔗 Share Product Link"}</span>
       </button>
     </div>
   );

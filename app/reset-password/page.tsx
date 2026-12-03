@@ -57,7 +57,7 @@ export default function ResetPasswordPage() {
             🔒
           </div>
           <h1 className="font-display text-2xl font-bold text-sand-100">Set a New Password</h1>
-          <p className="text-xs text-slate-400">Choose a secure password for your distributor account.</p>
+          <p className="text-xs text-slate-400">Choose a secure password for your customer account.</p>
         </div>
 
         <form onSubmit={handleUpdate} className="space-y-4">

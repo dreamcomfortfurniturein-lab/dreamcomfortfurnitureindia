@@ -56,11 +56,14 @@ export default function AboutPage() {
               </span>
             </div>
           </div>
+          <p className="text-sm text-gold font-semibold leading-relaxed">
+            Visit our partner showroom in Visakhapatnam at Sky Limits Furniture (Railway New Colony, Visakhapatnam) to inspect furniture in person — Call/WhatsApp Pranay at 9347965863.
+          </p>
           <p className="text-sm text-slate-300 leading-relaxed">
-            Dream Comfort Furniture India is proudly tied up with <strong className="text-sand-100">Sky Limits Furniture</strong> —
-            our family&apos;s trusted legacy brand that has been serving Visakhapatnam since <strong className="text-gold">2013</strong>.
-            With over a decade of craftsmanship in Andhra Pradesh, Sky Limits Furniture is the foundation of quality,
-            trust, and artisanship that powers every Dream Comfort creation.
+            Dream Comfort Furniture India serves as our primary online showroom and bespoke manufacturing brand, with{" "}
+            <strong className="text-sand-100">Sky Limits Furniture</strong> (serving Visakhapatnam since{" "}
+            <strong className="text-gold">2013</strong>) as our Visakhapatnam physical showroom location for in-person
+            viewing, timber quality inspection, and local orders.
           </p>
           <p className="text-sm text-slate-300 leading-relaxed">
             Walk into either of our Visakhapatnam showrooms to touch and feel the wood grain, inspect joinery quality, and
@@ -91,12 +94,12 @@ export default function AboutPage() {
                 <span className="text-gold">🕒</span> 10:00 AM – 9:00 PM (All 7 Days)
               </p>
               <a
-                href="https://wa.me/919959427831?text=Hi,%20I%20want%20to%20visit%20the%20Railway%20New%20Colony%20showroom."
+                href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20want%20to%20visit%20the%20Railway%20New%20Colony%20showroom."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-all"
               >
-                💬 WhatsApp for Directions
+                💬 WhatsApp Pranay (9347965863)
               </a>
             </div>
 

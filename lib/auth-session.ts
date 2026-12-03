@@ -185,7 +185,7 @@ export function signOutGoogleUser(): void {
   window.dispatchEvent(new Event("dcf_auth_change"));
 }
 
-export const ADMIN_WHATSAPP_NUMBER = "919959427831"; // Founder Pranay WhatsApp
+export const ADMIN_WHATSAPP_NUMBER = "919347965863"; // Founder Pranay WhatsApp
 export const ADMIN_WHATSAPP_NUMBER_2 = "919347965863";
 export const ADMIN_EMAIL_ADDRESS = "dreamcomfortfurniture.in@gmail.com";
 
@@ -266,7 +266,7 @@ Browse our handcrafted collections:
 ${siteUrl}/products
 
 Need custom dimensions, fabric selection, or live showroom video walkthrough?
-📞 WhatsApp: +91 99594 27831 / +91 93479 65863
+📞 WhatsApp: +91 93479 65863
 ✉️ Email: ${ADMIN_EMAIL_ADDRESS}
 
 Warm regards,
@@ -279,7 +279,7 @@ Handcrafted Solid Wood Luxury Living`;
 export function submitPartnerAccessRequest(
   email: string,
   name: string,
-  phone: string = "+91 99594 27831"
+  phone: string = "+91 93479 65863"
 ): void {
   // Silent fallback
 }

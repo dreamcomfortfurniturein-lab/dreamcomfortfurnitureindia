@@ -14,7 +14,7 @@ export default function MobileUploadPage() {
   const [subtitle, setSubtitle] = useState("");
   const [ctaLink, setCtaLink] = useState("/products");
   const [uploaderName, setUploaderName] = useState("Phone Admin");
-  const [uploaderPhone, setUploaderPhone] = useState("+91 99594 27831");
+  const [uploaderPhone, setUploaderPhone] = useState("+91 93479 65863");
 
   const [isUploading, setIsUploading] = useState(false);
   const [uploadProgress, setUploadProgress] = useState<number | null>(null);

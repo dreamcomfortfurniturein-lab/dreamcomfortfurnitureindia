@@ -165,7 +165,7 @@ export default function CustomerPortalPage() {
                 Browse Furniture Catalog →
               </Link>
               <a
-                href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20am%20logged%20into%20my%20Dream%20Comfort%20account%20and%20would%20like%20to%20discuss%20custom%20furniture."
+                href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20am%20logged%20into%20my%20Dream%20Comfort%20account%20and%20would%20like%20to%20discuss%20custom%20furniture."
                 target="_blank"
                 rel="noreferrer"
                 className="bg-navy-800 text-sand-200 border border-gold/30 hover:border-gold px-5 py-3 rounded-xl text-xs sm:text-sm text-center transition-all flex items-center justify-center gap-2"
@@ -310,12 +310,12 @@ export default function CustomerPortalPage() {
               Request Custom Woodwork Quote →
             </Link>
             <a
-              href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20have%20floor%20plan%20measurements%20and%20want%20to%20order%20custom%20furniture."
+              href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20have%20floor%20plan%20measurements%20and%20want%20to%20order%20custom%20furniture."
               target="_blank"
               rel="noreferrer"
               className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all shadow flex items-center gap-2"
             >
-              <span>💬 WhatsApp Master Artisan (9959427831)</span>
+              <span>💬 WhatsApp Master Artisan (9347965863)</span>
             </a>
           </div>
         </section>

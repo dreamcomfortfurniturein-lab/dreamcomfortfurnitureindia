@@ -280,7 +280,7 @@ export default function SpecialRoomsCatalog() {
 
                 <div className="flex items-center gap-2">
                   <a
-                    href={`https://wa.me/919959427831?text=Hi%20Pranay,%20I%20am%20interested%20in%20${encodeURIComponent(
+                    href={`https://wa.me/919347965863?text=Hi%20Pranay,%20I%20am%20interested%20in%20${encodeURIComponent(
                       item.name
                     )}%20from%20the%20${encodeURIComponent(currentRoom.title)}%20for%20${
                       selectedCity ? CITIES[selectedCity].name : "my home"

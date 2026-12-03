@@ -26,7 +26,7 @@ const PRESET_ROLES = [
   { role: "Customer Offers Coordinator", scope: "Customer Inquiries & Promotional Vouchers" },
   { role: "Showroom Media Curator", scope: "Media Assets & Videos Showcase" },
   { role: "Order Fulfillment Clerk", scope: "Order Milestones & WhatsApp Inquiries" },
-  { role: "Distributor Support Liaison", scope: "Distributor Verification Assistance" },
+  { role: "Trade Partner Liaison", scope: "Showroom & Architect Inquiry Assistance" },
 ];
 
 export default function AssistantDelegationSection({
@@ -487,7 +487,7 @@ export default function AssistantDelegationSection({
                   <div>
                     <span className="text-sand-100 font-semibold block">Enforce Master Audit Pass</span>
                     <span className="text-[11px] text-sand-300/60">
-                      Re-validate all pending distributor approvals and catalog edits
+                      Re-validate all pending trade partner approvals and catalog edits
                     </span>
                   </div>
                   <span className="text-xs text-emerald-400 font-mono">Active</span>

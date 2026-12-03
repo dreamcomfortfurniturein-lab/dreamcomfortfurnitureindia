@@ -13,22 +13,20 @@ export default function StoresPage() {
       name: "Railway New Colony Showroom",
       address:
         "Opposite HDFC Bank, Above ORA Motors Showroom, Railway New Colony, Visakhapatnam, Andhra Pradesh",
-      phone1: "9959427831",
-      phone2: "9347965863",
+      phone: "9347965863",
       timings: "10:00 AM – 9:00 PM (All 7 Days Open)",
       waMsg:
-        "Hi, I want to visit the Dream Comfort Furniture showroom at Railway New Colony, Visakhapatnam.",
-      badge: "Flagship Showroom",
+        "Hi Pranay, I want to visit the Dream Comfort partner showroom at Sky Limits Furniture (Railway New Colony, Visakhapatnam).",
+      badge: "Flagship Partner Showroom",
     },
     {
       id: 2,
       name: "Madhurawada Showroom",
       address: "Madhurawada, Visakhapatnam, Andhra Pradesh",
-      phone1: "9959427831",
-      phone2: "9347965863",
+      phone: "9347965863",
       timings: "10:00 AM – 9:00 PM (All 7 Days Open)",
       waMsg:
-        "Hi, I want to visit the Dream Comfort Furniture showroom at Madhurawada, Visakhapatnam.",
+        "Hi Pranay, I want to visit the Dream Comfort showroom at Madhurawada, Visakhapatnam.",
       badge: "Now Open",
     },
   ];
@@ -51,17 +49,20 @@ export default function StoresPage() {
           </p>
         </div>
 
-        {/* Sky Limits Heritage Banner */}
-        <div className="glass-card p-6 rounded-2xl border border-gold/30 bg-gradient-to-br from-navy-950 to-navy-900 flex flex-col sm:flex-row items-center gap-5">
+        {/* Sky Limits Heritage & Physical Showroom Notice */}
+        <div className="glass-card p-6 rounded-2xl border border-gold/40 bg-gradient-to-br from-navy-950 to-navy-900 flex flex-col sm:flex-row items-center gap-5">
           <span className="text-5xl shrink-0">🏡</span>
           <div>
             <p className="font-display text-xl font-bold text-sand-100">
-              Sky Limits Furniture — Est. 2013
+              Dream Comfort Partner Showroom — Sky Limits Furniture (Est. 2013)
             </p>
-            <p className="text-xs text-slate-300 mt-1 leading-relaxed">
-              Dream Comfort Furniture India is proudly tied up with <strong className="text-gold">Sky Limits Furniture</strong>,
-              our family&apos;s legacy brand that has been serving Visakhapatnam since 2013. Walk into our showrooms and
-              experience over a decade of trusted craftsmanship in person.
+            <p className="text-xs sm:text-sm text-gold font-semibold mt-1">
+              Visit our partner showroom in Visakhapatnam at Sky Limits Furniture (Railway New Colony, Visakhapatnam) to inspect furniture in person — Call/WhatsApp Pranay at 9347965863.
+            </p>
+            <p className="text-xs text-slate-300 mt-1.5 leading-relaxed">
+              Dream Comfort Furniture India is our primary online catalog &amp; custom woodwork brand, partnered with{" "}
+              <strong className="text-gold">Sky Limits Furniture</strong> as our Visakhapatnam physical showroom location
+              for in-person timber inspection, finish selection, and local orders.
             </p>
           </div>
         </div>
@@ -106,11 +107,9 @@ export default function StoresPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-700/60 text-xs">
                 <div className="p-3.5 rounded-xl bg-navy-950 border border-slate-700 space-y-1">
-                  <span className="text-slate-400 block font-medium">📞 Direct Helpline:</span>
+                  <span className="text-slate-400 block font-medium">📞 Direct Helpline (Pranay):</span>
                   <div className="flex items-center gap-2 text-gold font-bold text-sm flex-wrap">
-                    <a href={`tel:${s.phone1}`} className="hover:underline">+91 {s.phone1}</a>
-                    <span className="text-slate-500">/</span>
-                    <a href={`tel:${s.phone2}`} className="hover:underline">+91 {s.phone2}</a>
+                    <a href={`tel:+91${s.phone}`} className="hover:underline">+91 {s.phone}</a>
                   </div>
                 </div>
                 <div className="p-3.5 rounded-xl bg-navy-950 border border-slate-700 space-y-1">
@@ -121,7 +120,7 @@ export default function StoresPage() {
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href={`https://wa.me/91${s.phone1}?text=${encodeURIComponent(s.waMsg)}`}
+                  href={`https://wa.me/91${s.phone}?text=${encodeURIComponent(s.waMsg)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition-all shadow-lg flex items-center gap-2"
@@ -129,7 +128,7 @@ export default function StoresPage() {
                   💬 WhatsApp Showroom
                 </a>
                 <a
-                  href={`tel:${s.phone1}`}
+                  href={`tel:+91${s.phone}`}
                   className="px-5 py-2.5 rounded-xl bg-gold hover:bg-gold-dark text-navy-900 font-bold text-xs transition-all shadow-lg shadow-gold/20 flex items-center gap-2"
                 >
                   📞 Call Showroom
@@ -172,12 +171,12 @@ export default function StoresPage() {
               Browse Catalog Online →
             </Link>
             <a
-              href="https://wa.me/919959427831?text=Hi,%20I%20want%20to%20schedule%20a%20private%20furniture%20consultation."
+              href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20want%20to%20schedule%20a%20private%20furniture%20consultation."
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 rounded-xl border border-emerald-500/50 text-emerald-400 hover:bg-emerald-950/40 font-semibold text-xs sm:text-sm transition-colors"
             >
-              💬 WhatsApp: 9959427831
+              💬 WhatsApp Pranay: 9347965863
             </a>
           </div>
         </div>

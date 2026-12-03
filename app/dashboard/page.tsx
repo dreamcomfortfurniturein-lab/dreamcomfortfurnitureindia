@@ -193,12 +193,12 @@ export default function DashboardPage() {
               Need custom wood stains, fabric alterations, or room dimensions? Chat directly with Founder Pranay.
             </p>
             <a
-              href="https://wa.me/919959427831?text=Hi%20Pranay,%20I%20want%20to%20discuss%20custom%20solid%20wood%20furniture."
+              href="https://wa.me/919347965863?text=Hi%20Pranay,%20I%20want%20to%20discuss%20custom%20solid%20wood%20furniture."
               target="_blank"
               rel="noreferrer"
               className="inline-block text-xs font-semibold text-gold hover:underline pt-1"
             >
-              WhatsApp (+91 99594 27831) →
+              WhatsApp (+91 93479 65863) →
             </a>
           </div>
 

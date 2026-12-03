@@ -37,7 +37,7 @@ const faqs: FAQItem[] = [
     category: "Visits & Experience",
     question: "Can I inspect the wood, finishes, and craftsmanship in person?",
     answer:
-      "Yes! You are welcome to visit our flagship Experience Center & Workshop in Visakhapatnam (Railway New Colony, Opp HDFC Bank). For homeowners across other states, we offer high-definition video walkthroughs of your furniture during production, and can dispatch a physical Wood & Fabric Swatch Kit directly to your doorstep.",
+      "Yes! You are welcome to visit our partner showroom in Visakhapatnam at Sky Limits Furniture (Railway New Colony, Visakhapatnam) to inspect furniture in person — Call/WhatsApp Pranay at 9347965863. For homeowners across other cities, we offer high-definition video walkthroughs of your furniture during production, and can dispatch physical Wood & Fabric Swatch Samples directly to your doorstep.",
   },
   {
     category: "Payment & Financing",
@@ -122,7 +122,7 @@ export default function FAQAccordion() {
                       Category: {faq.category}
                     </span>
                     <a
-                      href="https://wa.me/919959427831"
+                      href="https://wa.me/919347965863"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-emerald-700 hover:text-emerald-800 font-semibold flex items-center gap-1"
@@ -148,7 +148,7 @@ export default function FAQAccordion() {
           </p>
         </div>
         <a
-          href="https://wa.me/919959427831?text=Hi%20Dream%20Comfort,%20I%20have%20an%20architectural%20blueprint%20for%20furniture."
+          href="https://wa.me/919347965863?text=Hi%20Dream%20Comfort,%20I%20have%20an%20architectural%20blueprint%20for%20furniture."
           target="_blank"
           rel="noopener noreferrer"
           className="shrink-0 px-5 py-2.5 rounded-full bg-[#1A3A2A] text-[#FBFBFA] font-medium text-xs hover:bg-[#111812] transition-colors shadow"

@@ -98,7 +98,7 @@ export async function POST(req: NextRequest) {
       subtitle = "Handcrafted Solid Teakwood Collection",
       ctaLink = "/products",
       uploaderName = "Mobile Admin",
-      uploaderPhone = "+91 99594 27831",
+      uploaderPhone = "+91 93479 65863",
     } = body;
 
     if (!mediaUrl || !mediaUrl.trim()) {

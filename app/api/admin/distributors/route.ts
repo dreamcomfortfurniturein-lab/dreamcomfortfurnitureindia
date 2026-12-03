@@ -63,7 +63,7 @@ export async function GET() {
               name: req.name || normalized.split("@")[0],
               email: normalized,
               phone: req.phone || "+91 93479 65863",
-              rank: "Associate",
+              rank: "Trade Partner",
               status: req.status === "approved" ? "Active" : "Pending",
               bv: 0,
               pv: 0,
@@ -73,12 +73,12 @@ export async function GET() {
                 year: "numeric",
               }),
               permissions: req.status === "approved"
-                ? ["Full Network Access", "Direct Selling Leader"]
+                ? ["Showroom Showcase Access", "Trade Catalog Access"]
                 : ["Pending Admin Verification"],
             });
           } else if (req.status === "approved" && list[existingIdx].status !== "Active") {
             list[existingIdx].status = "Active";
-            list[existingIdx].permissions = ["Full Network Access", "Direct Selling Leader"];
+            list[existingIdx].permissions = ["Showroom Showcase Access", "Trade Catalog Access"];
           }
         }
       }
@@ -97,12 +97,12 @@ export async function GET() {
       name: "Sky Limits",
       email: "skylimits306@gmail.com",
       phone: "+91 93479 65863",
-      rank: "Gold Leader",
+      rank: "Showroom Partner",
       status: "Active",
       bv: 150000,
       pv: 150,
       joinedDate: "13 Oct 2026",
-      permissions: ["Full Network Access", "Direct Selling Leader", "Weekly Payouts"],
+      permissions: ["Showroom Showcase Access", "Custom Order Desk", "Trade Catalog Access"],
     });
   } else {
     list[skyIdx].status = "Active";
@@ -136,16 +136,16 @@ export async function POST(req: NextRequest) {
     if (idx >= 0) {
       list[idx].status = status;
       if (status === "Active") {
-        list[idx].permissions = ["Full Network Access", "Direct Selling Leader", "Weekly Payouts"];
+        list[idx].permissions = ["Showroom Showcase Access", "Custom Order Desk", "Trade Catalog Access"];
       }
     } else {
-      // Add as new distributor
+      // Add as new trade partner
       list.unshift({
         id: id || `DC${Math.floor(100000 + Math.random() * 900000)}`,
         name: name || target.split("@")[0],
         email: email || (target.includes("@") ? target : undefined),
         phone: phone || "+91 93479 65863",
-        rank: "Gold Leader",
+        rank: "Trade Partner",
         status,
         bv: 100000,
         pv: 100,
@@ -155,7 +155,7 @@ export async function POST(req: NextRequest) {
           year: "numeric",
         }),
         permissions: status === "Active"
-          ? ["Full Network Access", "Direct Selling Leader", "Weekly Payouts"]
+          ? ["Showroom Showcase Access", "Custom Order Desk", "Trade Catalog Access"]
           : ["Pending Verification"],
       });
     }

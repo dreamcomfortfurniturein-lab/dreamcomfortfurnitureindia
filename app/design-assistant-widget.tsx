@@ -215,12 +215,12 @@ export default function DesignAssistantWidget() {
                   </a>
 
                   <a
-                    href={`https://wa.me/919959427831?text=Hi%20Pranay,%20Antiquity%20Bot%20recommended%20the%20${selectedCity}%20Heritage%20Collection%20for%20my%20home.`}
+                    href={`https://wa.me/919347965863?text=Hi%20Pranay,%20Antiquity%20Bot%20recommended%20the%20${selectedCity}%20Heritage%20Collection%20for%20my%20home.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full py-2 px-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs transition-colors text-center block"
                   >
-                    💬 WhatsApp Heritage Specialist (+91 99594 27831)
+                    💬 WhatsApp Heritage Specialist (+91 93479 65863)
                   </a>
                 </div>
               </div>

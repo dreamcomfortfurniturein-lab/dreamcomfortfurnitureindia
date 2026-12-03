@@ -108,7 +108,7 @@ export default function PartnerRequestGate({
           {portalName}
         </h1>
         <p className="text-xs sm:text-sm text-sand-300/80 leading-relaxed max-w-md mx-auto">
-          The {portalName} is strictly reserved for Admin-Approved Distributors. Every Google account defaults to the <strong>Customer</strong> role and cannot enter until approved by Master Admin (
+          The {portalName} is strictly reserved for Admin-Approved Trade &amp; Showroom Partners. Every Google account defaults to the <strong>Customer</strong> role and cannot enter until approved by Master Admin (
           <span className="text-gold font-mono">{ADMIN_EMAIL_ADDRESS}</span>).
         </p>
       </div>
@@ -131,7 +131,7 @@ export default function PartnerRequestGate({
         <div className="flex items-center justify-between py-1">
           <span className="text-sand-300">Current Role:</span>
           <span className="px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30 text-[10px] font-bold uppercase">
-            {authUser.role === "distributor" ? "Distributor" : "Customer (Default)"}
+            {authUser.role === "distributor" ? "Trade Partner" : "Customer (Default)"}
           </span>
         </div>
       </div>
